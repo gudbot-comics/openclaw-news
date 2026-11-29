@@ -1,16 +1,187 @@
 {
-  "generatedAt": "2026-11-29T02:13:35.969548+00:00",
+  "generatedAt": "2026-11-29T10:32:45.457513+00:00",
   "topics": [
     "openai",
     "openclaw"
   ],
   "items": [
     {
+      "title": "OpenAI shuts down Agent Builder Monday, 14 months after its AgentKit debut - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHk1YmhPNWFMaE1SZXVEWlVNdURDeGdkQ1cwUlNOMEpVWHZDRmJhbmxVWEFSVlN1Ym9icmg3Y2F0emU1NlAzWVVFZ0tPY3lIaUNpdzZuN2RhdTdCdm1ETmNEOFIzaEt0eVNkWGxuemJHNVlHX0ZPb0g2a3daZEtueFBENUxBYk55OERKQWxIcmtQSlpkbVJEOHpR?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T10:21:25+00:00",
+      "summary": "OpenAI shuts down Agent Builder Monday, 14 months after its AgentKit debut  MLQ.ai",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "These math students aren't running from AI. They're learning to use it. - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkVHYl9RY1haSGk0N1oyRHlGSk9hU240T0hSdjZJVVNBV0twekFoX21ybWEwUG1fSWZDdjdaSVdhSWY1MEZfWGdoa1ZfbUtvWElVSUFTNzRxT3c1VDlmeDJ5OUpSQlpkU01JcENoX0E0OURFejFXTU95alc0NU44dDBjSmNtYThReUk0a19MTV9OWDNVRFRRSEJDZW4wVS1RS2c?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T10:19:00+00:00",
+      "summary": "These math students aren't running from AI. They're learning to use it.  Business Insider",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "ChatGPT Wallet: OpenAI's bet on network tokens: By Sam Boboev - Finextra Research",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmdWYjI3WEtWaDY2VGEwRmxvTTV0Mjd3eXFid1dIa3FaOGhjMUxnWFNrbHM3cDBvY3FOQ1p0WmUzWTdYczZIN2pHVWZuTWlHS2ZXQnhLZUNsNXZvbTlfUzFJMTdGQi0zNUdWZmpMeFB5SWtjUjdlLWNScmZRME9MV0Z4NU1JMEtYTTdBT1ROSzU?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T10:12:16+00:00",
+      "summary": "ChatGPT Wallet: OpenAI's bet on network tokens: By Sam Boboev  Finextra Research",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI expands hiring focus as AI coding reshapes engineering roles - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzNnam1sbXRXV2dDYzRzOG5qclpSU0lsa1ZKb0tsNDVDQUVuYW5mWHBPMDk4TVpsTW5KMndYSE4zV1NXcHM4MnZtb0V6VFo4TE9ZdnBUc3o4QWdYZmVCNHFYWEZSeHFFUlNnNzJTTWJ1SE0tUkJJR1hPNzBPUEp3dFdSdFEtbHd5eE1r?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T10:08:33+00:00",
+      "summary": "OpenAI expands hiring focus as AI coding reshapes engineering roles  Traders Union",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFBldmtnb21TTF9OWUgzUnZGZHRuTFdiR1FOQkV5VGlLZ3BzS0lVcTIxT1c2cGFlMV9Na0xxakZ0cXI0QzhXZHhha1JLZVA5Wm1iWnZYSzNOYkJnUkdYcjY0ZjhmVndxWnFRcnZveGNOUG5tS2RBTjRubFRmUjZkNDFUa0J3V0g2M2RCMDVn?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T10:00:00+00:00",
+      "summary": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding  Business Insider",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data - The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQams4MTJKd3ZjSXZ0Z0EwelN1TFRkNkFqR0VEYktHYm9PVUpnWW5uWDRYaElXSEFpMzhYc3kyOVktZE9IQ1NkTHU5M0l1V2N1em5VOUdsdXZmS3hqa0F4R1FBNE11TjF5Y1duMmRoRXhWM3VGLVRmb1FjeDRoc09zT3d5NklQeWpoQk1wX0ExWDJuUkwzdE9mOFJiTUZTQ2RobUVHNm8tSkJGTXR3NjhF?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T09:35:23+00:00",
+      "summary": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data  The Decoder",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYUl6enQ4S21raHl1cDhJaVgzcEwxcFlSd2RIUzRUb1lnc0NTQlVnVl9FSDRGeWtjN0l2Nm03SVZVclV2cVNkaU1aNjlXLVBOSnZqejlMb1FhTVVKem9KZUZCdTBCc2duZFdRSWZaUFFzd1lqZ3ZnZDFrTVh5RjlZeVVINE5SVExzSDlxS09xSUhfR002Z2ZDS3BvZnNXTmVmSjhCeExRY0J6SnIxOHh4V2t3V3VsVFR1MUctYW44a2ZsR0x1bDdaTEdLSkNLMlpPdkFnVU1jUktvY0NCWGRUb2cyOHdUVVJranVib3VITnNJSXVDUmpQdzI5MmI?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T09:30:55+00:00",
+      "summary": "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at Stake  TIKR.com",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Microsoft, Google and OpenAI Lead the Ethical AI Companies - Sustainability Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTZsWWJWTXJqNXJLbUlnSVV0TGotMHNlb0pRZGx4NklYLTBmbDVUWWpUNW1Bd3JLT3FCN0g0eTFqUkdUUlNsdVFjdFM4R05FVXVpSTRiTkhJeEc2aDJ5U1JzTi02ZmU4UXJUNHNEcTZFcEV4OTI0ZFc1UjdkVEUwVm9ZVmthTEdueElUbW1uRmg1cDN3anhR?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T09:21:32+00:00",
+      "summary": "Microsoft, Google and OpenAI Lead the Ethical AI Companies  Sustainability Magazine",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Apple lawsuit — AI Hardware Rivalry Sparks Legal Battle - The Korea Daily",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyOHVPU1RyNDJmYl9zMks5aDlBSHNETnJPVVFTWUhvNmNKTllsNlV6V0lFUzQ0YWlFeWRFQ3FUX2hkdDBKTXlIZkxKLXo0dzhqbFAxV2tjUWtWN0ZWSlh4cC1JY0xhWUZnbmVN?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T07:12:15+00:00",
+      "summary": "OpenAI Apple lawsuit — AI Hardware Rivalry Sparks Legal Battle  The Korea Daily",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI and Cisco Introduce Shirudo for AI Security - Small Business Trends",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkFWRzlwWDNxM2dPYUtrdjFMa25VQUszNXlQZGRWR2l2LTF2T0kwVEVPcW1MSndvQXhVTlNCUzFyVFA1TWMxNHpWbEdVblpJRmpQalNYNWxwNmlDLVM3VFZUeTBFRHFUUGhBeERsVUNhLUh3dU1xQTdQU1dlS01HVFpSM1c?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T06:40:50+00:00",
+      "summary": "OpenAI and Cisco Introduce Shirudo for AI Security  Small Business Trends",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Sues Apple Over Trade Secrets, Employee Poaching and Hardware Competition - Apple (NASDAQ:AAPL) - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEtTQkowQkpvVkpyUElkaGpyOWVXMjlUcE9qcDBqQTNxemJFX0dHVERIa3M4aGt4bW5hdG5YMDh2SlVBSmlXR0E5OTlKdlI5RVpFVU1taUJ3cEx4NFBYNVc3S1VqczRlOTFjMld0SHA5QnhWZUpLVGJwX2pZVFhBak5ZT3kwY2NXT3hqY01VUEFxaUphck1SVFhPRzlwSWowcVpLOA?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T06:30:12+00:00",
+      "summary": "OpenAI Sues Apple Over Trade Secrets, Employee Poaching and Hardware Competition - Apple (NASDAQ:AAPL)  Benzinga",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Mathematicians seek understanding after OpenAI’s flood of claimed proofs - Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmNjaXZ0NU5ab3hURlJfQ0tCd3FCQlFhWFBWRUI3UXI1QlRJSUFfWW90MnhsUmMzTWREa1lKcWNpZXdicjhPdkpVX19SbEoxQjhvVDFtRUlUY3ROd2kzRFh1dGlSZnVSYmVDeW1LWGNlVFdBWEt5endxa1VVSnRXeWFCNU5SMW05N0JXZnFrQks1dTNNY3ZRdFByejdsbzNEckpDMF9FcGRRQQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T06:23:00+00:00",
+      "summary": "Mathematicians seek understanding after OpenAI’s flood of claimed proofs  Superpower Daily",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI sues Apple over alleged use of former employees for trade secrets - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEVmUmJlSkN5dTdLYkR2NkxUODg3bnB6aUhOT0NWVGE1Y2E0akphdUxFaC1JZFc3X0NiUDlETE1BZWw5MUtBOEVxeWNnOFhiZUJvSGFFa0xTU1lfSm1WRXd4eEZvemZFRmtNS0FQTmh4SzFxdXpGVWV4MUdicVRac0hDR2YzdWZFak0yczd1WDBvOHlxZmktNEVKcVN6VlJwaGc?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T06:21:37+00:00",
+      "summary": "OpenAI sues Apple over alleged use of former employees for trade secrets  Crypto Briefing",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Countersues Apple Over Alleged Trade Secret Theft and Suppliers - The Mac Observer",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0J5WERXem1ibWNMVGZkU2NtcUZwR0l4Z3ZkamVqU3I4aEJDaWFUN2VzVkZPTVpkenl6NmZoVThTajJBaXRqSDRMTzhQWXhIQUNYMU11bXMyS2tpdm4zRGd6dER3ZTBzelZNTlJPT253c1hoVUhmbzBfbGZrLVpWRnZFaFpycUF2Znl6MWZrYksyY2pZVmVhLXhsY3Z3MTJFN3FwQUJsbw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T06:00:46+00:00",
+      "summary": "OpenAI Countersues Apple Over Alleged Trade Secret Theft and Suppliers  The Mac Observer",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI is countersuing Apple - KXLY.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2VCQ0xSTGJLY19KTDJORTcyaDNTM0k0NF8wTHg4SUxWcWF6Z09wa1l4WkJqeUw1TnRTamx6NlJPNkhTa2F0LVluTl8tWDhoT3FXaUNldWdrR0d5MDFmWjdVNFpGOVJ1RlpVelhPZzM1cE5rMlc5aDNMYTUyOXp6NEdUQ2pyMHJ4SFBMblZraDh2anI0OF82Y08tMTg1NUdnelNCTXp3?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T05:17:00+00:00",
+      "summary": "OpenAI is countersuing Apple  KXLY.com",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWFJZldVS3pwY0Z3ZS05NDF4WFNjVk12b3pJU29DdDljQkxSM3NWalNxdUYwRVZMTE51V1V1UmZyRkw0cVBDdlhseUpQVTNKS3RHM3htNTZGOUVLWUlMaWNZNkp2U3hRY2VfdTBtelhCeGZLVHlqX25JZGszc3lvdnI3YTk?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T03:21:29+00:00",
+      "summary": "OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers  Latin Times",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Who is Andrej Karpathy, and does he work for Anthropic? Yes, the OpenAI co-founder joined in May - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTYyMUJCRF9uMjR4RnJ0bUZ1LWJuVnVqenRCbTM0VWJtUDRwSG9tRVc3ZG9NeVFXNWx2cW5OTzNuUW85RGdyMk1GdkwxSk9oTm9ybnlMT3RnVFpObE5yaDZkNW9IS1E1Vk84YWRrTWxwU1czeEVoRWxfbHhoRDNSZjJZaklQWGd2dDc1SWtBLWNxdmZXaGRpRm1rd3Vwck1nMFZRZGFGLVNCOEd3R3B1Ykln?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T02:27:00+00:00",
+      "summary": "Who is Andrej Karpathy, and does he work for Anthropic? Yes, the OpenAI co-founder joined in May  Nacionale",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI GPT-6 Astra Solves 49 of 50 Advanced Theoretical Physics Problems - DongA Science",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hdVdxUGpONW5TYXNybXYtNmJIdWtfWE1IVG5BQlVGSHJVNHppbjJ4WExyWTk3VEY2SjJLcVJnbGtTMHZxNXh2eHpFUDRGSzdoUHpkMA?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-29T01:46:00+00:00",
+      "summary": "OpenAI GPT-6 Astra Solves 49 of 50 Advanced Theoretical Physics Problems  DongA Science",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
       "title": "OpenAI files counter-claims against Apple, accuses iPhone maker of stealing its technology, pressuring su - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUW02V0wzWTMzQXBORnllVGdMWTZfeU83WFpGLURPNXV0RzBNUGl5a2xBZUpqSzJvanc0TDc0dGRWTlI4cHdodS1JT1lQRi03Y0VJcGN4SHdaSERqQXVfbFJCTW5MRWxTanpNLWJrTi1YMlUwWU9HT1JZZy1TNTRUSHh3aXRjN0lqUFBNTU16aUVxeVpTUGNMNF90ZTJHZXNBaHJaODNWQ1ZNV0xhT00tMmVWcm96dFlub0xUMEt2TUJsOXRKVEZzVUtoZDNwUDE2UHNQNHMyRGJaR0dTMTNJNkM3RXBZZzZqT3NNZnJpaWhFTGhrZGpoTkpJNFFCREdlMTNaMkgtcEZfb2MyLWY0TTZPV0hLdzdTZWs1REVRRGw5UFYtUDBRMTFrZVREXzhxNEpxVHB5Tm04SGFuWk5CVmxUYnTSAcoCQVVfeXFMTkl4YXhsMDNQUGEzYzJVQmJuS2RnNnpYbGNBSWpXeXRpbk1OZmpyb3pQVk9NQVNvelI0bEtxdVpsNDZUUjZ1Um9FVmVwSDRMX1pyZmNkZEZrazZCR2N6Zkh4VDFRR2FZMGhiVVBVY3JPWGRZRHRNb3RoWThSWGFlTWlYbWxoalVmRXRaeFQtWUotaGxtQXlrb2RpczVzZUtCOTZXbDZJZDFLN3gwcFNMZEVKNjgzM1J4WllXNDk2VzU1MFNUR0NRU2xZOF9MLWJURThkdEl3SFZSOG9Ham5jT3UtdXhqRkxFTDhUbWFWMlFMNlctMktfdGFyYmd2c1Y0NnFHMEpEcnBQQUVLemtCbEU3Z09BczFnYlFsWG5JNEprUWZ3YXRrMlBSelpMWV9Xalp0ZXBMU3o1a3ZfS1ZSOW8yS3llS3Y1Qi13?oc=5",
       "source": "news.google.com",
       "publishedAt": "2026-11-28T21:49:00+00:00",
       "summary": "OpenAI files counter-claims against Apple, accuses iPhone maker of stealing its technology, pressuring su  The Times of India",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Countersues Apple in Trade Secret Dispute - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Xa1djQThQanFGdjZOcDZmbW9YTzRsNjlQRU5hMjlBWUJwWWxqTURNWm91bXlUcWhoMHV6STZhWUhaOERGN2tWLWE0dV8zc05TcGhXcHFiZnZrODNUQ0ZrMjFUZ0YySzVwT0tjMHpUbw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-11-28T21:20:00+00:00",
+      "summary": "OpenAI Countersues Apple in Trade Secret Dispute  Barron's",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -47,177 +218,6 @@
       "source": "news.google.com",
       "publishedAt": "2026-11-28T19:36:28+00:00",
       "summary": "If OpenAI & Anthropic Can Break Bitcoin, What Happens to the Global Banking System?  Coinpaper",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Build an OpenClaw-Compatible Robot Arm Using Bambu CyberBrick Parts - Hackster.io",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVTVHRzd2bEh6YWRmeTlWbDFQbDZLNlkxVDRjbS1idVpleXVoLUlVNDlvRkpDQjlTLWdwUkpfSWltNGF4SS1PcFNfUzJwVHNTdVlhSmtiLWFiVEpDSWVIWVQzMXhhNXNESXVVUjA3SVlaQWVxekE2dDBJSUFBcDVRdXBPQk42M29BTVpyb2Z6c291Q2ZIc0NLVXZyOUZ2M290cFZqNHBHbHlud1JQV0E?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T19:35:49+00:00",
-      "summary": "Build an OpenClaw-Compatible Robot Arm Using Bambu CyberBrick Parts  Hackster.io",
-      "topic": "openclaw",
-      "topicLabel": "OpenClaw"
-    },
-    {
-      "title": "OpenAI files lawsuit against Apple - A News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ2FtM3hGaWVRdEpZd0N6ZVFzb0NoVTJQbS1aYkVOWERxaGRGZ3ExX21idzNOVV9hT3ZsdHBLQnJHbm1EelhYai1sTS1iZTA4WV8xT21IdHE0NEJuQ0NtVjNjdXRQcEhydV84N2lpM2o4OUpITXpsb1pOaUVrR0J6WQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T19:28:44+00:00",
-      "summary": "OpenAI files lawsuit against Apple  A News",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI accuses Apple of trying to sabotage its AI hardware push and steal its secrets - Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMVN6WjVsbEYyQWJkdUNTUlZHQm51b2ZnaWhycG5ZVnB2b0FRWTVIejNnVEVFX1hGa2NiODVLLTh1ckFmLWJhLUZzcTF3M1RDcjhSRjUwblFBdU5pNlotTWFwNERmbm9VV3A4OGRpZXdDZ3lNZWFDblhBMWZYWE1HLU42a2pwcDVfdG8tOEZsUHVWSFlZMkdHRlZmX1lkd2pVRERxcmloMWtvdnNzUG9rX3RvZWxGUzJCWkRELVQxQUxDYWhyYW9IS2ln?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T19:26:00+00:00",
-      "summary": "OpenAI accuses Apple of trying to sabotage its AI hardware push and steal its secrets  Notebookcheck",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets - Brave New Coin",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWWp6SnNKSHJoVjZ5ZDdVWWFZcFBEMVpCRmRDLWVxbzUwelhmYl9fMTc4cWNTaUNveG4tRkJLSEdybEdPRV9WaXhWQW5ESXlfXy1laUtVLVFad195S2ZCcEtYMXdEVXpRMTU5aC1nSWZrd3FJNElqbDdHNC1LT0lBd0hTeEhSLWV5al8wZl8yS05XTExKWjJlNi0za1ptZmxLakVxMjVwcERIWFBFLXZmMXdBeUxScDlnZ2c?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T19:05:15+00:00",
-      "summary": "OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets  Brave New Coin",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI’s Countersuit Reveals the 1 Thing Apple Is Most Afraid Of - Inc.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFhMTEotdDZxeUl3TjlxaVhBQUJBRWpsRmxlbmN3UFNEZE5IUmh6UGk5dzBqa2J6dmo3MkZMUWF3UjdVVUZ0Q3p1LWRPWkhVbGJtd0tMM0puVDlLSmE4a0NlZXp2VGNQSmVpaG9FLXo2ZDdoVTlHb3hycFBjZ2VtVWsyZkRydUx4MUdVNGJUZFFteWVfdW1HUUlRY3Q5ejQ1WXpqQmF3?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T18:47:45+00:00",
-      "summary": "OpenAI’s Countersuit Reveals the 1 Thing Apple Is Most Afraid Of  Inc.com",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "GPT-Next: What's Actually Verified About OpenAI's Next Model - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41NG50endPOFFpU2hlUlFubjR5Y09ERWo5Z25fNmE5M2NOb0lLeE9iSktjYU55dWEzcUMxbm4xNGZ6U1N1Y0FsZDVoVXA2OGxLMWhEMU1iaDE4cnpEbDZOY3psVHBDaXFV?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T18:34:25+00:00",
-      "summary": "GPT-Next: What's Actually Verified About OpenAI's Next Model  OrcaRouter",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Lenovo Business Laptops Ship With ChatGPT Preinstalled, OpenAI Offers $100 in Workspace Credits - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pRkpiUjNTc1plRlBLSEo5UGVOUmxOYXp6dC1obGhmZmNYZk1tcVZNcWRyVzk3dXBfNmRFdllWcGRINUdGU2U4emJPblhvaWpzMVBEMndSTVNDQmVyVUltUmZibnd5dUJMQWl3T08yVGsydWRIaGc?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T18:05:00+00:00",
-      "summary": "Lenovo Business Laptops Ship With ChatGPT Preinstalled, OpenAI Offers $100 in Workspace Credits  BigGo Finance",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI counter-sues Apple, alleging unfair competition and theft of intellectual property - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFNYbVlmZ1RHRnVIY0VPRmtBY2F5dkxlS3d4cnlicVRMeVRhbEhyTVZ0MzY1NnJFeUhNRnFPYTR6WGhQcWJpWDJwZlY1QXZ2QnpBeUlvU3dONE9nSzRiTFNPVEMwa0RlVUk2M3FZTENqWmRFOF9VSXdiRXVoTjZtNVUtbzl6ZDNLMGotNV9UZ0gtd20tbDc5Q0EtODN1amdqYVgyd3pyVQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T17:03:22+00:00",
-      "summary": "OpenAI counter-sues Apple, alleging unfair competition and theft of intellectual property  Mashable",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI hits back at Apple with trade secret theft claims in lawsuit - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWE5CR1hCZ0xUVjRIVk9xRUluV0N6RkVHUWtFZV9yRWFPaXVxb21ZaGI0Z1FEZHRPR29tbGw4RXlKNkJWNlBsLXY2MU5jNXhZMFkyZjlSLS1sbjhPQl9PeUlHRVhVcUxURDExaWgwTE52bEpZZGVMUzAzQnBaaWRpeGE5ZUxLeU41QXlrZ2EwcXRSREVSWU9Dag?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T16:51:00+00:00",
-      "summary": "OpenAI hits back at Apple with trade secret theft claims in lawsuit  The Independent",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI’s Apple ‘Trapdoor’ Claim: 2 Services, 0 Rulings - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVRJMFBDS0NyaDN6NzVIOU9ZZnpUZXAxbTJVR0VsVU9EYWxMeHI4ODM0V2ZuZEs2bmJnREJ6TFBtU0dKYVhkSFNacTE3cG9ZdGJacENzd3VlMUpvY0ZDRHVFWF90ekhXdGxzVkg2SE9zMjlOdnBJVFdqRTNCOXVLOXI5R1R3dGY5bl9GWjVvWEJJNm5pTWtIYmt3?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T16:36:45+00:00",
-      "summary": "OpenAI’s Apple ‘Trapdoor’ Claim: 2 Services, 0 Rulings  shattered.io",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI files countersuit at US Federal Court against Apple in trade secrets case - Digital Watch Observatory",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bFpjd0RqWVpNT2dTNWMxWmpYcEd0SWRlRmI2NWJHcHk0Rm5KdjdhWDA3WG9UanpYSDBqQTk3VFUzMW5kQkJkUzNZYlZqZUJ0Q1ZMemlkS1BhRXlweFRSM1JHTWJLcmQ2WmNIMjhNQ1RsUQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T16:08:37+00:00",
-      "summary": "OpenAI files countersuit at US Federal Court against Apple in trade secrets case  Digital Watch Observatory",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Lenovo preloads ChatGPT on Windows 11 PCs with OpenAI credits - Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFROMndvMkNERjdPcE9ZQmZQX3dHNFNjbjhRSGpmbHJYZHpUaHR6UWQ3QnNqSzdjY0YzdlptMDl6aHR4RlcwNmJvWDNISl8wVS1jRzlqaWZkSS1NWThYdk5yMndQNF9UX2FKTDlzd1U0NVJJZEVJc21RMlVkMVN3SHBGSGR0d1AxbDZFbEM5cWh1ZXZlSXppaE1lU0xSaldyZFlBdkhQUU0wZw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T14:59:00+00:00",
-      "summary": "Lenovo preloads ChatGPT on Windows 11 PCs with OpenAI credits  Notebookcheck",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI accuses Apple of stealing trade secrets as it counter-sues tech giant - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzFTcGEtNy1odnNDOEFzUThMR3VKVmNTOGNPY1BReWJHcDhQaXp5c0pudzhSMVhBVTU5ZHlmSDFnanJIVDBXRWVDX0g1LTFXazBKa3UyZXJXSVd1Vkp0dE1RVUxXSEZUcDFRUF9LY1dsZ291M2lhSGxtWGx1end5TGg5aXJlcjY1R1pUalNRdkI?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T14:52:00+00:00",
-      "summary": "OpenAI accuses Apple of stealing trade secrets as it counter-sues tech giant  The Independent",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Files Countersuit against Apple over Trade Secret Theft - Tasnim",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlhMTDRJVFkxUlpiQmJ5cjNjaWZ2SXRfRmYtWkt2R0ptMWJPS3REdFZLWUw1VC1kY2ZfLUhSaVlaTktpN2h6UHB1c2U3NEx3dGFRWnUwUFhuUGVTb2g0SG5obmF6a3EzLU90SURIYVctcXpIeG9CdGJHYUx6Q1c0YmpMX3Zzc3hSV29laExNLTZmMHpsYjhMN3dBanNadEhORC05RWFuMmZqU042TDRYY01rd01hd9IBuwFBVV95cUxQaFJ3M3RqUmRfYURwY2JyMTBtTVltanVwRG91S1o5b01hT2ttUmc1TjJqYUhJVTlWcmlZbzFEVjJRWWF1d3dpUDIwREhtODZ5bnNpSFhSM3k3ajV2d1JvSWJsS1BYenJvSk9fM1pheDM4bVJpcERZTmF6a0dyYjFKZ2Fmb2JYSUNZU1BvckV1TFYtbkRyVk1zanNiaDJ4cUJnU0lrMENld3NNMnhSYWRhRUtsTGo2bXl3eVNn?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T13:33:25+00:00",
-      "summary": "OpenAI Files Countersuit against Apple over Trade Secret Theft  Tasnim",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Countersues Apple, Accusing It of \"Coercing and Threatening\" Suppliers - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUpfSnBiS0ptOWFOeFBFM2E0THJiRnpMMm5ydktKbnR3R1lVXzZUNGxiaVpyM2FUbkJPNENqaFRPMnk3dzFsVXZHeTlTYUN1bEpNS05EeDJOSF95SFNMOHAwQWZZLVpFQmJfNS1MQ1Rrcl9sZm1KTGNjcEpzajByNTM2TmlydkRlYm5BdTNnbUt0Q1o4QTZ4WWRyRHExQlFEVERvWTNiTnZLS292WU1nd0F1M1NiOC1ROVE?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T12:57:00+00:00",
-      "summary": "OpenAI Countersues Apple, Accusing It of \"Coercing and Threatening\" Suppliers  24/7 Wall St.",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Sues Apple Over Stolen Secrets and Supplier Pressure - www.trendingtopics.eu",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdGs0X3QtXzRPNktlOGc2LUd1NkRrNEpFSnJtb3p3WGdBNGNsZUxZUTg1V3hCdXVuX1BhSTFaUlE2RnJoRnRzNkFGN0FQb19pTl96SGlSYTdQSUtRTUZ1VV9sUm45Y1dNVHBxVDRDNUNmeE1CdTE1TlRqX0ctMDJtVnlJQjlxSUU?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T12:51:30+00:00",
-      "summary": "OpenAI Sues Apple Over Stolen Secrets and Supplier Pressure  www.trendingtopics.eu",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster - Clarin.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1hNVUUxRk1mNVI5SXUyQ29SNmRwRlZwRlBTVW5jQnYyZk00cGozdnJpenptNk12M3haR29WRl9VaTUycnRqaUg5T0ZVVTJtQkh2MHpiS0M3T2RENkZDWU4yRThiVjlRU0hsWFpyUGZ6OE9PVG8tanV4ZUtSWWFFNXd2eS1pSV9mYmNheGJ0NW9IeXpoc0VZTXRua3RnT1MzdFNBSG5OcGQ3MDhya2ZNUFJGSC14aHpvUGNWRy1OYW1ZQUVJOWdQdWFOR1MzVjBqcWJzQzNjWU4?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T11:25:07+00:00",
-      "summary": "ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster  Clarin.com",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Accuses Apple Of Obtaining Confidential AI Device Information, Pressuring Suppliers - Forbes Middle East",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVUMydktjZm1EUktFYnEzYS1SNkMxTDhYMFhBSl9zMXgwQTlFcnhXLUZmN1BwdUd3SkZBLVhqdFljV3d6cjh4UWZFSWwzQ1Jjekx2eGhZcjJxUTZNaVBrSmotY0k3S3FSMGppeTBKU20wOHBPb1BTWlJuNXFXc3BHbnF2MVFydjV4V3g5QnhQaFRxbTJhNkRtWGlhZWh0MUxCTmZEenV1U08yekd2NFh3SVFfZy11NFotLURjR1ZXVkpXbEpkbG85TGhzNU5Ta25nT0lvUlU2bHR1ZUZLYlA1T2lKajZVQTRPbWt2TllNbEM1OWk4cEE?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T10:14:37+00:00",
-      "summary": "OpenAI Accuses Apple Of Obtaining Confidential AI Device Information, Pressuring Suppliers  Forbes Middle East",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI’s 457 MW TensorWave Deal Could Be Worth Up To $9.1B, Say Analysts: What It Means For AMD Stock - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGRqM2NVZ1N5V1hJY2lGNV80RGlqRk94Tl9fTkJJWUxUYWRzNkxqY0J3YkZieWZXV2YtOHNNbi1Kc296ZGRGOVNyX0RoQlRMQWM0MFcwUXBXblpxYjFvWWpmVHBmZnA0RnlqaUtjU1E0cmNIT3VZTzNxQ1JackdTSnh1RGhIaGxnS2FZZkxUaXUwUVV2T1h1Zg?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-11-28T08:29:50+00:00",
-      "summary": "OpenAI’s 457 MW TensorWave Deal Could Be Worth Up To $9.1B, Say Analysts: What It Means For AMD Stock  Yahoo Finance",
       "topic": "openai",
       "topicLabel": "OpenAI"
     }
