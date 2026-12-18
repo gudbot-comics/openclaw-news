@@ -1,15 +1,69 @@
 {
-  "generatedAt": "2026-12-18T01:17:25.084385+00:00",
+  "generatedAt": "2026-12-18T06:44:55.668239+00:00",
   "topics": [
     "openai",
     "openclaw"
   ],
   "items": [
     {
+      "title": "Videos of OpenAI’s new flagship model are creating privacy headaches - Morning Brew",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVJnV0toLVM3NUJqWm84Q0thUDY3TWhyY0duOG5TNF9WZzM5MnFyQWtIbnlxVkxDd0ZScUhPalNLNjh4aG9NNGN2WUZxT0V2WktPa2k4UWZ3MHJGa2I3dDRHQ1pLYUE5aTBQeXdmMkVjNE1pZklkMmRtQVI5SXhEeElid2thb283Umx2RmlZYlpwMkhESGhqSVpDY2loY3dwQ2x6ME9sblVZSTkxMEpR?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-18T06:13:00+00:00",
+      "summary": "Videos of OpenAI’s new flagship model are creating privacy headaches  Morning Brew",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Holds Onto The Secrets You Tell ChatGPT - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWZJeHpQbjZzNUdBZ3h0VWQ3MlhLZmpmSkJweUpiWXlGRWVSZkZUVGpTdEZtUnNDb0NyY2VUTEtlblpEM1Fzb1VJcUtlMlkydkYzNDMycjdOaEk0amVoZmRBYTV3ZFY5eUNsQXlOVGZ1UTNhZFVxUzNLMlVaTXBBNllyekJKQUs0UmozVjVma291bmNCVzRzUXZ2aGRPeHhSOVJMX1dxVDV6bTFf?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-18T06:02:53+00:00",
+      "summary": "OpenAI Holds Onto The Secrets You Tell ChatGPT  Bloomberg.com",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI AI Speaker Delay: 2026 Out, 2027 Reveal, 4 Unknowns - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOXVEZmdCS053YTRRZDRXUHUzQ21KQ0xwbTVZZG5UQzNCcklVOVF0a2FYVTZHZEZNYmliXzI0QWJHalJiTF93bC0ycTFXZjQyRU9zRlhubmlzOEdENjBlVW1BLWt1UmtWbVA3SXNiRDFDeUdTcmhnZ29CWW9NWjJlSjB5SnhlR3ZkMTFIcmJ3?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-18T04:30:39+00:00",
+      "summary": "OpenAI AI Speaker Delay: 2026 Out, 2027 Reveal, 4 Unknowns  shattered.io",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "ChatGPT for Apple Watch lets you call or message your Dot - 9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44XzFQT2tzVm1nZnI2SjdLbmx1bHNkb0syZEtBS1UtTDF2VEVoRlJWQ1dJOXMyM2RfN1ZoTWdDV2J3TUZIUWRYWFdqa0lRME0yajFWRkNxU0tsZ0pFQXJBQk5pWk94R1BSU2RXN2h4b2pvNGVZSW9ybw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-18T02:58:00+00:00",
+      "summary": "ChatGPT for Apple Watch lets you call or message your Dot  9to5Mac",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Users bemoan changes to usage limits after massive ChatGPT update - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDJzSjBScGtDdFZMTFBRMHJVck9kMVhCYlFyY2Nlc2ZoSWY3aGgwQzV4Vzl3aG1HZWE4bXBFUUs4clJBdmhfYk5MakVOYXhTbWFsRzFRWVY3RW9TSWtDX3BzM0FtbUIyUDFwLWJzSFlCOVB6WTdETEJaUjhyaXp5b2E3Zm1tSXpGS0oxQ2JJRzMzbG9P?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-18T02:17:00+00:00",
+      "summary": "Users bemoan changes to usage limits after massive ChatGPT update  TheStreet",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Powerful new OpenAI model raises questions about security - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXZfVjZCOHNGaVM5UmxJMFFUMlhrbGlMbjU3MkNoWkEyWHd5WVExSWQ3TmxCRVBZQ0puaGtzeENDR3h0RWd0S2lqYWFMS0haVHIwMW9mX05iVE05bFdKY0FVeUE4QkFIdUU2SUlIbVFpWnpvQW5RMDMtZDM1eU9LYk0zaFFPVEpzWkVoaTlPVG1qM0tqbUxma2wwd3Nnd0lVb1E?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-18T01:52:33+00:00",
+      "summary": "Powerful new OpenAI model raises questions about security  NBC News",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
       "title": "OpenAI turned 1 million potentially deceptive election images into cartoons - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2d3NjN5SVUtdHNHcjV4RlFIVkN3Wm8zSzRWU0JpOXpsUkdqN1pZMEFtZkhFVzZPMVhlMXN5QWRhb1pPdE1ta1VQRXExN0l4SWtfQVRsb0xCUlFMRXpQYjd6Sm9UQTZyZE40a0ctRkJndC0tQ3ZoSjBKY21BZms3NEx6OFRfbTNZTnZWZVZIemdENll3YWczN2hDWmRhVVdfTU1TU18tMV94Qk5pNmhMSllmRWIwcFAwd2VneDcyajR0WW8?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-18T00:31:54+00:00",
+      "publishedAt": "2026-12-18T01:00:00+00:00",
       "summary": "OpenAI turned 1 million potentially deceptive election images into cartoons  The Washington Post",
       "topic": "openai",
       "topicLabel": "OpenAI"
@@ -29,33 +83,6 @@
       "source": "news.google.com",
       "publishedAt": "2026-12-18T00:09:00+00:00",
       "summary": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back  SiliconANGLE",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Major Labels File to Overturn Landmark OpenAI Legal Win in India - Digital Music News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWc2MmkyQXJKYnFGZG90OXVLT2ptYzRNMElhYWpmYjh6VXM3NEtVbTZpX3hCeXQ1YmVkOUtkSGZOLUM1ejhPMVhNNXBacVJKbG0yaFRQTzRpeEdUU29BOUw2SzlBZjlxTkxHcDUzRGpIWlN3cjIxSURtMFYzU282SXpJY0ZVZi1xb05ySWl4V2FtMjJj?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T00:08:15+00:00",
-      "summary": "Major Labels File to Overturn Landmark OpenAI Legal Win in India  Digital Music News",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Holds Onto The Secrets You Tell ChatGPT - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWZJeHpQbjZzNUdBZ3h0VWQ3MlhLZmpmSkJweUpiWXlGRWVSZkZUVGpTdEZtUnNDb0NyY2VUTEtlblpEM1Fzb1VJcUtlMlkydkYzNDMycjdOaEk0amVoZmRBYTV3ZFY5eUNsQXlOVGZ1UTNhZFVxUzNLMlVaTXBBNllyekJKQUs0UmozVjVma291bmNCVzRzUXZ2aGRPeHhSOVJMX1dxVDV6bTFf?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T00:02:52+00:00",
-      "summary": "OpenAI Holds Onto The Secrets You Tell ChatGPT  Bloomberg.com",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI says lawsuits over Canadian mass shooting should be moved out of California - Courthouse News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHpDQVlJTnE5RkctZzNFSi03ZzRLN3RoLTdwMEd4aUFJQ2NjcThBS29mR3RITGxJRGIzdnV6OXRmMm83amlnYUthQ3VjYWhWdnJqWWJENktySEZZNTA3dGpzRmgzMktXelZCSWVXSUZkSWMtendkcUhINlJYa0FOeGZHTlFUZ2R3eEtaRXYwcE9wajJvNGxYRkRoY0lxRV91MjZkTkhkUWt0Z0hqRnFkUEdyY0k?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-17T22:29:09+00:00",
-      "summary": "OpenAI says lawsuits over Canadian mass shooting should be moved out of California  Courthouse News",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -96,15 +123,6 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "Newsweek files copyright lawsuit against OpenAI on behalf of news industry - Washington Examiner",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnhaUHJjaUZTMnN4R0VwWDduM2FsNkdMbGJZTEJ5UmMyejY2ejZsOTMzdHdXdE16eUdKWV9LZG8zbVNKa01maUNaeDJicWpQX1VJTWRNNXhPSnlQaEV0aXY2TlkzR3NzN3ZHNHZzNUFxRDdidWdHQmJ3Zi00eGh2WF9Ydk5kcWxTRTUtelJUdG92bmR2djd4d3RLa1BwenBORWVWNmU0QQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-17T21:45:12+00:00",
-      "summary": "Newsweek files copyright lawsuit against OpenAI on behalf of news industry  Washington Examiner",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
       "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements - The Register",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnFuUDVZVjZ3cDMtNXM2MEk2VWNOMXktMEhoRW13OGh5RE1GWkRVMER6c080Wjdxb3BRVjRiRVN6TzBQbFowWUN5Zm9SbVBldndMcWN3VjJabTlxdy1FQWN6Q2REUlY5ZW9SM1NhbWFiU1NaeGtyUDJvbjRSRTItY2w3R3FJYUhzNlF6c1lHd3pPeTZCUFZYa1lOamE0TFBxNy1ZdVRLZm5xaklycVBiMllqQWVjUmNwVmhiMXVYdjJTbHQwYVE?oc=5",
       "source": "news.google.com",
@@ -123,29 +141,11 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "OpenAI Creates Investor Relations Role Focused on Retail Shareholders Ahead of IPO - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMTNBem5lWFZDcXh2SkVfQ19sRmtQblVMc3QxVWVDSllJa1V1QzFWaU50Q0hOd3QzcGFiUDdPdEp1dUdoenZUTW9aZVlZOFdFV3dqWUoteTliSWtmV0Z0TXllMjBlaGVfa1N5Wk8xcXg5NThfLUFRclBvNDRPb1dfWVJvN281M2ppYUJpOFFDMDZmR0FFZ19YR0pQZkdkZjlWdXlZT0hkS0tSYTJxOUVNdnNaMUxMMFJ0aThudjVseU0yX0pUNWgyVjJGN1UtSTJTNHZUcWNfVWJ1bGVLa3hF?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-17T20:45:04+00:00",
-      "summary": "OpenAI Creates Investor Relations Role Focused on Retail Shareholders Ahead of IPO  Benzinga",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
       "title": "Newsweek Seeks Class Certification in OpenAI Copyright Lawsuit - Unite.AI",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdGFzYm5TRGdsQWdkUHBwMzF4QV9UcUpDVmU1dFRuYWNJSEd2d01IeERBSWZ2OVR4RzVFNzZHSXZ0ckxuSjNBVUhSNV9LN2d3LV9CQmJLT3FZbjJrX0Q1WmliYnV3Z1dwZDY4dXpuQmQ4WFZ3TVp3alEwU09IenNLY0RBelQzaGJuRGxlSQ?oc=5",
       "source": "news.google.com",
       "publishedAt": "2026-12-17T20:42:10+00:00",
       "summary": "Newsweek Seeks Class Certification in OpenAI Copyright Lawsuit  Unite.AI",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Community activists, parents rally outside OpenAI HQ - KRON4",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1lPYzVUbHhwVmx1c2RsXzA3VV9tMXRrZVp3N2UxOWZzbVVJSEl0aFVURTNiYkM5WTk3cTFLUDNFcnd3YVFBWjBhNmpDSENfT2h3WTM3ZlVhc3l3aFBlU1ZCQ0hvY3RoLTFqNEtpU2cxSzZoRUhuRUotUXhta1BiemtGNklMOXJ4NG9HYUktdG4tUDA?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-17T20:10:16+00:00",
-      "summary": "Community activists, parents rally outside OpenAI HQ  KRON4",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -177,11 +177,11 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaWQ0dDR3RGhuczFFRVFibm9sWW9BZEhxTzVZallMZGgzaEhHR1ZwRzliMDlFQ1NkR2t4MXFrX1VzcU5KWHhpS3RScUQ1cFhyU1pTZDN6YlV0WFZHMGI2LVM4TUlmWHZmYTNqT3hvNnVOWXRmWERNU2VhRkVDWThTRFVtLUtFenB2U3JVNU41Szc3LVBud3haam1qWEx6dw?oc=5",
+      "title": "CrowdStrike bets $43.9B, but AI providers lead - VentureBeat",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUG9WYTdYY2ptSlphQ2hfYUU3YmRqeWNJNmRjWWtJM2tfazRDSkJGWVJOMndpNDNlQmZHYlgzcmJRbDRqcTVtZGpaRWRiM01TclRVN2dDVVVXdlJHQnBMQWdnWWNoU1RZNmsyeFRjZlo0R1RVajRZSDFQZU10RXJXR3NqNXdWVnFORzZOUlBYb2FjTW95aHdGdHB5dlk1bjFIOWlscUZ1Ri1JOUZwQkpOdWI0M1ZPOUVYcThYbnV2U1pzbFpqajhhRG42QWNJcjZBeERPVGl5QUJhWHJKNmkycQ?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-17T18:53:08+00:00",
-      "summary": "People are going viral turning GPT-6.3 Astra into a surveillance machine  The Verge",
+      "publishedAt": "2026-12-17T19:14:29+00:00",
+      "summary": "CrowdStrike bets $43.9B, but AI providers lead  VentureBeat",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -204,20 +204,20 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "Anthropic unveils new dictation tool for Claude after OpenAi launches 'Skydive' - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0NKUEZaay1lVElwME1uRUpVT2V4TWo2cFNhNmFJb0lvdG5WaUwyZU9xYklJaFp1YjN4dmJ0UWhBa0tURmltS2ZycTJ6amhxWnFXZzNnU1FvQ0JBTEhndWxaS1N0Qm1fTURmcjc3b3lzNXdIbHI3cGpGYXVCQjNQNHd1ejc4MVp4SUIzVjBmYll5dlpMVE5aSmxjQTVyb3I1T3VueXVhazEyeVZrdXctUjNZamVCOEFqZkt6NA?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-17T18:44:53+00:00",
-      "summary": "Anthropic unveils new dictation tool for Claude after OpenAi launches 'Skydive'  CNBC",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
       "title": "New details show that OpenAI's new hardware device is a donut-shaped speaker - How-To Geek",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbXhrZEZnMXp2d1RTeGo1d3UzdDF3UTVBU2JldnlrWUFaNFBiX2hQRk5zel9YTnU1ZERNbDFWLW00RG8wWTZTX1YzdG9xVG4wZi1zY00wY28tQUhwMlEtc1ptcVFlMkphUkhydFFMNXFyWlR0UjAzTjJCYy1oclZaVzh1NVRGeFUxVmc?oc=5",
       "source": "news.google.com",
       "publishedAt": "2026-12-17T18:40:16+00:00",
       "summary": "New details show that OpenAI's new hardware device is a donut-shaped speaker  How-To Geek",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI wants Washington to create a new federal AI regulator - FedScoop",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQekJJQzIyc2NzdGZCZ2xQTHVTU2ZQYVlBLW1wYmZUWXFqY3pUYUh2MGlpYnRhWXZ0Y3pQamNXQ3ZXX1NRbmp2c2I0Vno5YTRjYmZIcUoyekRSZzc2OXp0X3NRWkU3bnNoR0M4Qi1hcWFRMGFUd0xTektDUENzeWJVcHFSYUJndGdOQ1JBZllmVnFnZGMxSk9EU2cwQUxIaU9TVEFHeTFaSGV4LVhHTy05eTJyWnE1V1phWHhSei1jYml5azdlSXYxZkJhaTNQRU9QSndacmxVWkJCY1lNc3dYamZLZHRYZC1JRE9hNWlLcy12eTFkTmRr?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-17T18:33:22+00:00",
+      "summary": "OpenAI wants Washington to create a new federal AI regulator  FedScoop",
       "topic": "openai",
       "topicLabel": "OpenAI"
     }
