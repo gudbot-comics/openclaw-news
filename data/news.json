@@ -1,10 +1,136 @@
 {
-  "generatedAt": "2026-12-19T06:21:42.692323+00:00",
+  "generatedAt": "2026-12-19T12:37:41.110344+00:00",
   "topics": [
     "openai",
     "openclaw"
   ],
   "items": [
+    {
+      "title": "OpenAI brings live video to GPT-Live-1.2 - Qazinform",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GN2dOU2p0cHlzbE5weUFKVlh4Sk5kMWxmU0ZFN2RGMm90UVBrSzVkTUNZdFBWY0NQVENTWGx0SWxyUHI2SkE1ZTZrdGRxdjBNSm9sSy0zcGphazI5OEhFYjU5WUJqbG1RQlM2S0d4QWIyd1dpbDRfVHJzR1BqQdIBfkFVX3lxTE5ZOTlCc0loYlloRG5ET0lWM2FwTUdmRzhQS2FSTHVTWjVYX3BJdC1JMkNreXFZdDg2TXZDblJzZ3FqMm5feEJHZGpQemRUdlJkVm5lb1RTZHZXM2FqWFJLVDd6SGY0QkQ1OGliWlFIS0w0THpqdHhGaERjUzBndw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T12:18:42+00:00",
+      "summary": "OpenAI brings live video to GPT-Live-1.2  Qazinform",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI launches GPT-Live-1.2: ChatGPT can now see, listen and speak at the same time, gets 15 new voices - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUWlRMTg4aWJPaDRIZENva3czTHJUb0VRMVVKN2tmSHdIM1RVLW5xX0hKQ0ZnLWtNMF9WTmRrWEQxM2U2eHBuclNwc0h5QlVQQndrRlZ4TUlrRFdPS2xDWHBPOHZaajVGdlAwODNsekFCOVRpdHlFWTB3c25WS2ZpNXhwUVE5MV9wVGNjdWZOelFtUHBFeGFmcFY3M0p3cXZyMDhiTF9Od1IzRHFSYTU0QmNTQkVjcmtRMTkyUGJiSjZSY2k4NmxRU2R2VDBrTjd0RGxlZHFGU19MNUZ6MVZSWkJtRXdTQ0x5NnlFY1pMaTV0V3RSdlhNWVIzNzVUMzFJMURTM1JrbjRPREU5d09ZLVpB0gGXAkFVX3lxTFBRZDREMUplaGM1MU9kV1pSekMwa1BxNXB5M3FKa05SV01nQTktQml0djR1YkVDOExWc2tOVlg4YmNidnlwV0pBVEFhU3plX2lpN2puMldwN1VFbThXQ3BLX0lLaVBPeEgyWFFMVGxoWXVjQTFhVGloM201b0piWU1FVU9oWV9KSmlEXzVqYTJyMmxXUmZ0NGtTd0c1VHMySGh4T3F6ZTRlQkVlVG9SYTNzV2pWdFl1VVN2U3FLMFR1NVZSeVB1dzZHejZSVW1vSzRjRUpnWEh3S3Exbjl0QWVIRFY2QWlzQW1HN3lVMWJ1dHdjZzFMaFIwSDd3RW9VOXFfU2FsVDF6aG9jSkpJQjJEd2NfN3BvTQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T11:37:00+00:00",
+      "summary": "OpenAI launches GPT-Live-1.2: ChatGPT can now see, listen and speak at the same time, gets 15 new voices  The Times of India",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI models tune an Etched chip kernel to 97% of peak in 28 hours - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVZMbnFLejRkengyc3NIUVhDTXkxSE1zU3BHbkJ3eTlNZWc2NVFGcUxKTXplUmlZNVdMNGpVY1hFTmJ2c05FSWRTZEJFV1hRdnJPX2ZXS2VCRktZY1BKR3pId1QzQzZ3VmtBX2N2TUpJdnlUZ19tNldfMjFYaHNBalVnYzV6QktxQXh1ajFDODlid2VlTkZBU0ZLU3R3OHNqV1E?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T11:12:54+00:00",
+      "summary": "OpenAI models tune an Etched chip kernel to 97% of peak in 28 hours  Dealroom",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Top 10 of 2026: OpenAI, Google Transform Effingham's Future - Effingham Herald",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdE9NV194VWNWMnRibHBicWpjZEtrRE9veEhsMXNwTTJuazJqQTB2a2JwZW9ta2VhUDlyX0xKWkxIdnBaeF9jT2ozRndxRVF0dTZnVklwMUEyUkhoV2RNdk5sVHplTFJlWlk4NERkZXNCaXZoSGM5ZVZPcDI4WTZNSTUxbUlNZzZRZHBkWGJZMkdTckZxR2M3cWpoanFGTXhmT0ZyaC1vbi1jQkVxakpaVV8wbkV3bGtGOHgxZXJsU3F1ZUo3aWtkeUc0Zy13QlBrX0JIaVFra0syNWE1aUs0SUwzbzRPMU5ReHc?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T10:51:30+00:00",
+      "summary": "Top 10 of 2026: OpenAI, Google Transform Effingham's Future  Effingham Herald",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Confirms Modification of AI Reward Function and Deletion of Multimodal Data Without Notifying Users - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54T1EtcWY1dHdhXzI2MHZmakRVLUc4SGVQMnYybk8xUklrRFNyVkE5MzZTSDlxVWZ5WEh5djM1T0dVaFZOaHNKRE15NW5fX2ZHbXVj?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T10:31:03+00:00",
+      "summary": "OpenAI Confirms Modification of AI Reward Function and Deletion of Multimodal Data Without Notifying Users  36Kr",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI says agents, not chat, now make 76% of its enterprise AI output - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWxqNE13eG9wLUtmSDk1OVA3MGtoY2lhM0JmRTFqeUNXUTFadm9MVWdIQlVUbGhHRWkweDJZclN3UGdjT085Um5QRWNTLXR4WVBudTZzb0l5aXZBSEY4V3dQd0wtNzdxZ3d4ME9jRkV6eEpsRHVsV3FxUjNCWm5oQUxmWjhQeWp1SGp4NVNR?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T10:21:23+00:00",
+      "summary": "OpenAI says agents, not chat, now make 76% of its enterprise AI output  PPC Land",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T10:00:00+00:00",
+      "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety  NPR",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI GPT-Live-1.2 Adds Live Video to ChatGPT - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeXJVLW9WeWllUWtodFpUNHpzb3RDdzJRSnJJaW9OaHVpN3YwemJULXo0Y2l4UkRWM2pjdS1KMXhuS0g2bWRremZrUHFNMmI1c09ZdDBMWEpZUHFQZ0ktLUlrRC1DN2JUcmV0QzFIZGtfWnN6bERzZ1dqWGoxVEFBS0dOMTEyNUpDdmc?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T09:00:12+00:00",
+      "summary": "OpenAI GPT-Live-1.2 Adds Live Video to ChatGPT  CASRAI",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI’s Codex quiz gives human oversight an awkward report card - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5TRGFORGJMaEVxWFk5amM1SjdUczk3bW9FaFVuTEdNamV5YUR0R3lxejJKa2x6cl9fN1pQRkdNQkZ3QQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T08:54:13+00:00",
+      "summary": "OpenAI’s Codex quiz gives human oversight an awkward report card  Digg",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVN0SnVhR201M01qeVpibUlaWnhpWkpmaG1HRTRqdzdRM3dNblcwN2x6RnF6SWtiS1J0WW9xRjlVT1JrcVNjd3c3ZktPb1R6eW5UWHMxOVB4TDU4MkxYOGtYZGlYWjA2VWdobmVhSnBReHNlVDZoMGg2d1N0ODR2Q1NremRwTWdaRzNnUVFXR3NFbFdnVlgtdmJ1TEFRQ3RvU2lZSFhKVzhEMTFIVXlpSW5VNXhxbkNIbmZSYmZiQkg0SXdlRDJqMUlMNHJvZDFqb1N4ZnNn?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T08:33:41+00:00",
+      "summary": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case  Forbes",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI brings ChatGPT's Skydive to Windows, offers free access to Plus users - Neowin",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDNPVkdQYXJneWVkYUF1X0NBODRldks5VkVlVVVocWtadGEzNElnWE9VRlEtM1o1b3IxN0M3dFJ6V3oxMnJXM0kwNFcyQWJfdml2WDZINzVhRTRoQVM5UnNmMVc1SzIzWVdoT0JXTV9kSXM1eVRGMmN4Ukh0bVcwVFNwSS1sY0ZXT1ZhT0FfSWdyV2lpQV9IV1BZTmh5SjVMaktaTFBR?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T08:10:01+00:00",
+      "summary": "OpenAI brings ChatGPT's Skydive to Windows, offers free access to Plus users  Neowin",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T08:08:17+00:00",
+      "summary": "Introducing GPT-Live-1.2 with full-duplex video  OpenAI",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI: Codex Design Decisions Up 16x, Staff Unsure 43% of Time - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2FiSXdVTWtOWWhoTnRGYUVBWEhoRE1MT25wSkFFS0MxTkhQRE5TQk5zSWxjSEhtLVl5eVB4Z1FWaVp1MFRTZ3YzTGMtSEw2ek94UU9lTi12bjhScVlFdEk3RVlkZ2FnTnRqLXVVVHl1amJoSDZzSVZUM3BXSWlLVW5laHI5NmhlN0JsVERtSUU?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T07:57:25+00:00",
+      "summary": "OpenAI: Codex Design Decisions Up 16x, Staff Unsure 43% of Time  AI Weekly",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI takes ChatGPT into marketing as Anthropic exposes $390 army job ads - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekdRWFgzQ1pPSXhoNHI3Y3NfMC1kWFpXT3AxZW9FMXdFYVAtTkRHdkh0bDBNV2dPenh1bGNfR2pkN2NuRkZEX0pUb3RkaXNQTi1qZFA0LXA0OTJGTmJzRTQxRGE0MzRRSHhqWV93OGFzVWxoeUlZYjZrWHR5TFVxaDQtUTBIVlFaS0dVRDBDOHdMM2dST2c?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-19T07:56:23+00:00",
+      "summary": "OpenAI takes ChatGPT into marketing as Anthropic exposes $390 army job ads  PPC Land",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
     {
       "title": "OpenAI moves safety teams back under research chief Mark Chen - Dealroom",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRTVZQm1wSU5USVZSX18wSUtuNThBMUgxd25ua0lBLVQ2T0VSNUJGcEVmYzhfTm1MdXBNX3JBUWpOMzVDMzNUclRlRWQtRjlyQXJLMDdaLWN4c2ExX2Nvc1ZCQXYzbHVVdktzRkpXR3pVNTBuWUdvcjNQa3VkU0hxY3VZZFpWSXQwUWMwd1V3R0RGTEpOc3BiWlFEWQ?oc=5",
@@ -24,11 +150,11 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "OpenAI, Oracle’s Natural Gas Pipeline For Project Jupiter Data Center In New Mexico Delayed Again - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTkNGWlNzRWtiUmFBd2ZDcXpWS0J5Y0VzNlVneS1hZlphejU0aWFFZXNOWU5BUE9TdzdJZDNld21BWUduclpBNVRUOUJmZ1czQzB2MDA0R1FBaHBwWmR2MDhHZ1FwUmNyZldpb043a1ZGWDJPbmEyWGNPMks1Y2NwZFpXTDRZTThkR09WY3M1VC1xQW5hM05tbkl5RlFIMFVFOWNPcm13dFNvQzFZRU9Qa1lFWS1tOGJyWlAyWEIyeFNYb3BXc1pHOUoxcVBkbTF6LWIxUXJaYnZlMWNEYkVGcXFqbEdjbjROVHZrbVZR?oc=5",
+      "title": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40aXpsNTNER0pGaGNUcWtSWl9DcmVQQXY1TjhpMDdDUWxwd242eDF5OGpKTm5YTkh2anFHRU5zZ0dLblBNNTZUTEl3MlJYUTg2VktHQm1IMXVyUDFYWmplQ19rUWxYR2pfN2lvSXNGOFI?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-19T05:27:00+00:00",
-      "summary": "OpenAI, Oracle’s Natural Gas Pipeline For Project Jupiter Data Center In New Mexico Delayed Again  TradingView",
+      "publishedAt": "2026-12-19T05:05:44+00:00",
+      "summary": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial  Financial Times",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -69,15 +195,6 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-19T01:54:00+00:00",
-      "summary": "Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI  Newsweek",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
       "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit - 9to5Mac",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUEpmcHlBVHNaYy1tYXM4b0ZrbFUwdEM2eDFTMFFfMG9sdG96R0JCdmRQRnFNaUtQb2JTaEVueC1kMUF5MWxPdS1faEdLbnVUa1BzNmd0enk5eGVCNTJCS2FhMWFYYTQ4N0ROX3psWkNlckN0Uk5lOElvUUlJMVVYRFpaVEU5UWkxeW81MEFWUEdQVGVoUk41UWZJS2M2WGZabmE3TVl4NVI?oc=5",
       "source": "news.google.com",
@@ -96,128 +213,11 @@
       "topicLabel": "OpenClaw"
     },
     {
-      "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-19T00:17:00+00:00",
-      "summary": "Foundation Friday: Google, OpenAI and Meta release new AI models  SiliconANGLE",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Brings Skydive to Windows with Temporary Free Access - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd2x2ZE9NRXZHbmhsa1puRGRueE0xdWxqXzdVbVY5OVdCTEJhU09vSU44UkR2c0hZeURtbG52VVpnN0xXRjlkMkV5RTNxUU9QaElxaDdtSGpsMGxZeHo5cHV6UUtRMDR5WHdzcGlMbHBoYTRfS0ZDT25vNTF1VzJncGlWbmtYaVBY?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-19T00:11:10+00:00",
-      "summary": "OpenAI Brings Skydive to Windows with Temporary Free Access  Unite.AI",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Energy Transfer pipeline for Oracle-OpenAI New Mexico data center delayed by three months - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdW1QQURqVHQ5NVpkOVloWVB0eEdPY3o2Ynl5TkplZ2ZiWlhzTkZRM0RWVVJ2N3F0Q29YT1Mwc2JMLXpRRUFMVU5jek9QMVAtSFFFaDUyRmhtcEdpRDhzRjgxQjk2UFM3M19LdFZUTTNaQjRoamRqVExac2FaYkNvRDRLa3VOZ2ZkdTQ1VXl1QUgwUTNCT0cwekhXckszakZFRk1zcFludlhfUFJ5SjRoNTRBUGZqTzYtUlN3Sk5MRlk1VHJVRVE?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T23:57:10+00:00",
-      "summary": "Energy Transfer pipeline for Oracle-OpenAI New Mexico data center delayed by three months  Seeking Alpha",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11WmtyNkcxSnZlOWk4RDhCQzZ4VGx5NFRSTGcwZGJEODdlNTNqa1ZiSHJiTDdXR2p4amxGd2t0Z0Z2R0xxMXZIQnBlaTJxaERNbUsyd3laNkRrVEJ2VFU0?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T23:40:13+00:00",
-      "summary": "Qodo reviews code 1.5x as fast with 50% fewer tokens  OpenAI",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI seeks retail investor relations lead ahead of expected 2027 IPO - Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3Jjck0tYnpJYV82aXUxWVl3ZVdTeTViblNfam9GcjFhS2kzX1V2NHU2WXJEdnNRcVc0UjlaVFEzaVBFQXVOdDByTFpGZEVQbVNFNUNZaHF2M0hmNVU4bHBKbkYyc3B1M1lZVkVhWXBkbTZlVjg4Vk9aLXo4ZzdpYlZNVmQyVE9NMXU2LUxUSFBWYWlwOUN0TV95UldIZw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T23:29:38+00:00",
-      "summary": "OpenAI seeks retail investor relations lead ahead of expected 2027 IPO  Beinsure",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmFMcmVweWR6aEtuRjdCZ1B2ZU1oUnoweTZoeG0yR2g0bFhOYXQwLWsxcFZ0RndiVHl6b3ZTa3hmNWQwYTkteG9XTm9BNkc0NndiMDZqQklQbkw1Q0R5WU0yamZHUjRCb3AyYUxyUVlta3VOSDZCUFpqMHQxX3lnbVU0Nk41VkRRX1lyWVE2TGM0dUcyRHFaT1F1Q1pWZzlDa3o5a3JRU08ySzJETjVQNUVLRU8?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T23:05:53+00:00",
-      "summary": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months  Bloomberg",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Models Optimize Inference on Unfamiliar Etched Hardware - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkZCcWsyaGgyTlZCdzZDVjBqY1ZVUVpuNkotdlRnbndRWE5fYURyeGp1Z1QwNU5GUHllbmdjQW1KcHd4VmVpLTdCeTIwN3Vzc3NNOTVsY1lkQVd5eHdTRzBFLTh4ZjMtSjAxRWtGZmNMeENSOWszaUV1aHRiVzR6WFh6djB6empGNTBnMQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T22:57:10+00:00",
-      "summary": "OpenAI Models Optimize Inference on Unfamiliar Etched Hardware  Unite.AI",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOWVaMk9jN0hnQkc1cnkyZjVOTDd3ZjIwOXMwY2YzWllVaXpWanJacm9WZmdQbk1oTDFSb3NIQ3ZhQk9CRnB2UHdJVUpCNFdSZTFxUmRQb21BR0pzVzBIZUktTXU3Qk1sbTZtckFkN0pGdEJUSGpYOVNUZXVVMHZaQ3ctcERsYWtweFBoM291NVNhT01Q?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T22:49:54+00:00",
-      "summary": "OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows  The Defiant",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "From better models to faster inference with Etched - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcUxiVlhqSDZiRFUxb3RGdmdYajdFMUxrYjJ0QWg5b0RLWlQ4SDY4V1dXeVZFVndVNnVYdjJNemxWWGxZalFRSUpNN1VHWWUybVptZmwyQUEtTUk5QTJiVFRVbDM?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T22:28:49+00:00",
-      "summary": "From better models to faster inference with Etched  OpenAI",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "How loveholidays grew bookings with ChatGPT Ads - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nUm9XN1NqaDVrRW1BU2JqemJvclZxcnBHR0pGUVJDTElxamF5WVlmMkVjeGFRdXAzUU9aVmhCQzUwMTlkZDFYVWg3TnRZTGQzdTY5NEJ2dUJydw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T22:28:49+00:00",
-      "summary": "How loveholidays grew bookings with ChatGPT Ads  OpenAI",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week - CNET",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTk0VGtVdDJDdElzZEVrYzNjTWxFSktLVlB4Y2NBQll0eFBzWHlYdlk4SnFZOVdRVXFsdUFUNnppZTlOUHRkWGRUQkxORXU2aWxFMnlMbHJQWWduR0pWdVRUVXZqZFNIajJsMDc4UGw2QUdPSUhLaW1IUGxVc2RVU1BZMHNDLWgxcmNUeUQxRllaOXpkMmctazJNVQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T22:13:58+00:00",
-      "summary": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week  CNET",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI’s Latest Model Sees the World Around You, Screams - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTV9MLXpCUzBpd05NczBQYTA4X1ZIRW8tT2FaY0JTVkZIUTZ0N2F0RzNfNThBT1VXWk1Ub3F5QWg4TUNMUklqVlFJU3dfZUJuT3MwVUFSYTNGODBXcWREQ2xBcTl4X1FkcFQtOGhtUG5MWEpqMndlOWhxazhSRFVaNHRiV0h0eDBSLXY1emNn?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T22:10:54+00:00",
-      "summary": "OpenAI’s Latest Model Sees the World Around You, Screams  Gizmodo",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI study exposes how autonomous agents slip past human oversight - Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVjJucy0xSFdUd2xsRmxjY3c5SFJoVVYyYXhkU3p2VUJ4Q1ZuRjl5NXFpTkM4MHh0ZERzQVpSWENWb2t5NmY4X0ZLTno5OHp5OGs3eldtYjIzRXlmUEdYUm5CWFNHb3dHQXlyd2l6U3JwUE5QRHBVX0MtSnJYdXdlNGg5UnFsQmI5eFlGMzhmdFpEMXNaemprRkFDMllQRHFGNGdz?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T21:59:00+00:00",
-      "summary": "OpenAI study exposes how autonomous agents slip past human oversight  Interesting Engineering",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0l4NzhiY3BabEJHTnpjM3lnWGFZOGpIeHNxTFp3a2RNMm4wX3FScjVLMTktQ2VNb0M1UVNUM1VJXzNwdVd3UG9UOG0wdGh3d2x2dG1pTDZFdG9YUlZYaFp1RDBrUGQwREY2RExLc0l0UmxZNWswaFQ5T3dJcEk5QzA0enZIR1FnZ0pRd0psaEUybjIyS3lhR29nM0RkaG03aEE?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-18T21:31:00+00:00",
-      "summary": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes  WSJ",
+      "publishedAt": "2026-12-19T00:17:12+00:00",
+      "summary": "How a small wealth firm puts ChatGPT, Codex, and dots to work  OpenAI",
       "topic": "openai",
       "topicLabel": "OpenAI"
     }
