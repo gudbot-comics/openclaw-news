@@ -1,25 +1,160 @@
 {
-  "generatedAt": "2026-12-23T16:35:17.143547+00:00",
+  "generatedAt": "2026-12-23T21:30:55.199941+00:00",
   "topics": [
     "openai",
     "openclaw"
   ],
   "items": [
     {
-      "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds - WYFF",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kTm9tREhPRkxuZ0toVzhNSXIzTWcwX1h6MmkwRXNmQTJvd0FFMHJKRHozbDVWeDVXQ0h6YmU4dXQyVVlDZUpHWjFPLTFsd2JtYXl2R0N2U2t0d0ktSHpnRVdubTJCalIyWXhDYllMNVJZdUJ5S3JRcW8zcw?oc=5",
+      "title": "OpenAI's Altman proposes US agency focused on protecting, helping humanity with AI - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0Z4XzVieHFkTVB0ZXNIWXR0OVM2dnRQTFBnNzRjZzllVVBDeHBPeDN1Y2VpSWFmbXNoTURsdTN1Zmw4X1ljc0diVHJDd1Q1NXFwWDZleThZRTNyWWN0WE13eUFnZTdVanJySXQ3WWtnay1yYUlvTHFIVkRlZF9mbVRiWjZFNXZGUHJHVTdRMjAyRkF5d3p3dHVMbjZWdXdFYXo1ZUFEWnFaY2k5VGpIUjlwX09kNDg2U3c?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-23T16:23:00+00:00",
-      "summary": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds  WYFF",
+      "publishedAt": "2026-12-23T21:09:10+00:00",
+      "summary": "OpenAI's Altman proposes US agency focused on protecting, helping humanity with AI  Seeking Alpha",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
     {
-      "title": "OpenAI, Anthropic & Meta Launch Voice AI - Briefs Finance",
+      "title": "‘Trust but Verify’ in AI. Anthropic, OpenAI & Nvidia. ARD #234 - AI: Reset to Zero",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQlNnWU1zY3pmT1JkeWd4eWQ2WWg0cnZmcXBXd0RILS1IdnNVNWVPdTAyLTlQRmotSnkyOW1Hclp0YVo4LU1sYUlTdE1VWnhfd3lEd2Uxazh3aWJLaVRUUS1ucVk3Rzl1SVlHVGNFd3g0MGtYRmpDZ0Q2VnlGQ01YWG9B?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T21:02:28+00:00",
+      "summary": "‘Trust but Verify’ in AI. Anthropic, OpenAI & Nvidia. ARD #234  AI: Reset to Zero",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI rations GPT-Ada, but ChatGPT already has a Critical cyber model - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONl9JU3dxS1UyOHdMSk13OHNEMWtRdjl4YXVrTmgzWjdlbFh3eUZDeHBCT1FpY25GcVQwSVE5bDJodnJUSVc5UjFMbXZnNUtfUGU5OTRJbERkaXJPOG9xWl9xSlRkMW5XcmMwamllNjZJalpuMy1FeHZUcWhwWFV6bFdqQThpeXFEMDVlSFAzaVc?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T21:01:38+00:00",
+      "summary": "OpenAI rations GPT-Ada, but ChatGPT already has a Critical cyber model  PPC Land",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Can OpenAI's Skydive Teach You By Watching You Work? - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWHhkazJFUGw0TGZxVEZJNXNjRjdtaDFlaVd0M2tlQnZVQXZkUHUzeHN2cjZQTGtvV1BIVkxqZC1TcGNDdzVKNFl6SHdNWGdtTmpTdWJ5TUo4YUF5Y053X21BUGZpYUxqdjVsRWRyZDhIVUVLSU5lNzJ2aEVQNlM1dHNFVEFKVFkwRm9sZjlXRURoS1dPQkd5VmxackhmVlFvSzJnVlFn?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T20:54:50+00:00",
+      "summary": "Can OpenAI's Skydive Teach You By Watching You Work?  Forbes",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI gates GPT-Ada, Anthropic restricts Claude 5.6 AI research, and EnCharge AI tackles data-centre power - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN04wd3VBSHd5d3plNzdJSGhVSU1wZFFZRjJUb2ZRWTBWSWtLSEZnUDlBZlZldjZYMVZKNTBmcGdRcE4wa1lIUnNLQnR0ZnJGTHpzNncwb3ctS2NULTdwdzlEdGtBd2U3TFBTbV9GT3pkdk9mRXlJdndZT2xmZDVuV0g4bkk2MkxTOHFHTzdaRTAwRk50Vlp1MUNKNnNoSUpxcVlxeG1mN0ljMTZkaV90Z01TX2JWT1VFWlV3LTQ2ZUVwaGJ2YXJRaHhseGJ1X1JsVzV6SWJn?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T19:22:22+00:00",
+      "summary": "OpenAI gates GPT-Ada, Anthropic restricts Claude 5.6 AI research, and EnCharge AI tackles data-centre power  Dealroom",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Movie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM2xRME5UTzMwbjlUNEkzTldhcUdLaDU3VVNGVTFESE13T2FLSFRYQXFKZ21RSFp6eUFNMnAzQ3MySWpTbzdhdmFaWE9tSEhsUkc5ZnFVU2hVeG9RZ05zcWx1dXowTjRSR0ZOM2VleDlRdzlsRnZjYS14dHVtVjVYZDBTeF9BZHZ5Z1FULUwtRkpSdkc3emRzY2I3Tkg4Z3IwLW5V?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T18:59:00+00:00",
+      "summary": "Movie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI  AP News",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "How Nvidia's credit rating cut could impact OpenAI - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0doT01EVC1fV2VpSFZhXy1KeXUxaDREUUdydlR2c2RHWTBITHYyejZLRGhmc3FvZ2o5Sm91c1RNNVNiWXhvWEZIUFVYVHlnM25QVjdVMTllQVdKQjVMVmZKTHEzQk5fZ0ZLcXRGZDNXeUwxRHRiak1vQjMxeUREMFJQSGJ2c0g1YVUyZlVndi1UbXY2T2pF?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T18:53:23+00:00",
+      "summary": "How Nvidia's credit rating cut could impact OpenAI  CNBC",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Readers mostly push back on OpenAI-backed ‘The Barn’ data center near Saline - MLive.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzQ2cGVULURrYjlWallfbXZFOWJZSmFkTUxxQ2c1Yk5JWmpBcEZ0UVhxSm5wVjZHY1AzVTlyZzdGRkxzeFZ5cHVnZkZwdklaRE9Xb0haX2YwS2lMbThwUldoenIycmVmTF96MHNWV0w5bFVHVFEybV9WMkdqS1dKRXFBT3pxdGctREF0YUdmckw1LXJxb0Z4NUptT00yYnBpaHRtZkd0ckhGT3l4MFFoOWVfcWpNSlM1TWk4b0hYRVpHdw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T18:40:00+00:00",
+      "summary": "Readers mostly push back on OpenAI-backed ‘The Barn’ data center near Saline  MLive.com",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Opens Frontier AI Model to Select Enterprises Through New Voyager Program - CDO Magazine",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM25LQWw0Nm40M0NYVnBEX0gwS3FIekVTdWc1c25JUmxOZnhFRVhXQnU4OVM3TGNOcEhkaEZsMjBhYThNNnNPcGhVdkVZZmN5R0xzcG5oM3RwQ3hLWXltYXpOX3lteWdWSWFDeUZ2U0JZdl9QemlTbHQwQkRHR21vdXh5LTFEV2FSU0R3d2xNMi1tZDB2aS1nbklPVDBpU25qNU9aWjJhZ1JQNTBLZTg4dlM3N3Y?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T18:35:00+00:00",
+      "summary": "OpenAI Opens Frontier AI Model to Select Enterprises Through New Voyager Program  CDO Magazine",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T18:33:51+00:00",
+      "summary": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT)  Seeking Alpha",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand - The Information",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWF9vaFpRZHNPTDBHWFptRDR0T0hmTDA4V0pGWExxR1lZYmxDbWVJejdvWERxRHhHM0dOeHdhWVc3M1hLV3MyVGdEcHlaaDZJOHBINmFBUFlZTXA4QVJ0RHQyaFctcHVKZVFDSTF0RVdCcmZRcGNjUjAtZXd2c0t6TVVXbEJTWmRlLUs3S1YtLTBnUGtBc2hMWWFyY3NVaWVJRU5B?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T18:11:00+00:00",
+      "summary": "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand  The Information",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T18:02:20+00:00",
+      "summary": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation  Reuters",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Skydive Launches Voice Desktop Control - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHo5WTVXMVhndlYtdW1MZE5JVVRtRU5TVndrcEFLS0hINkxGbVNCQlQ4ZTIzaUI0YW8zZklqTW9DaHpSck1VWENSUWNlcmJXNlBpUVE2Yk8yTno2MjRaUXh3c2hhRUNhRl85VzM0U3RnMVF5VE9aVkFFbjl2ZEtNSTAyLW5IRUNq?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T17:23:00+00:00",
+      "summary": "OpenAI Skydive Launches Voice Desktop Control  Briefs Finance",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Parents Sue OpenAI After Discovering Son's Chats - Patch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONVBNXy1LTDEyMzEtdkhpNGtzMDR3N1ZiUWJtVFlLd3hTQ0Y5ZU1RUDNFaHVXNWxVYlNvMEQ2clNsUklyckY1V0RnTVJjN3JkY0VwY2Rta1pVLXNXVzRUQ0lGaFRwZVhZTmxYT3UzdWp5UE9IYTBwYUhUTzVxU0dvSDRkUExZUWRCbm5aRmhueUFxX2k2aG9XU0xzdUHSAa4BQVVfeXFMUHNZd2JxcWY3RmVJVXFSNUExTHgxbWhEMWFUNHJqZENYMmJGNjVCWDVoNnpxaC1OdlFBdEhrcUJ3ZmV4Z1JXXzZkT3V4QjAyUmhGTmxYdU5vdGF2ZEU1MFRGdW9EVU9VZVpiNXNCNVM2SzFXZURIOVgtNVZfelZJVFlBLWNMX3RsWVhZdVBkSl93VDBXZTZXZEFKbEhkcTZtbWdXZ1JkeVFORHd1b21B?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T17:18:14+00:00",
+      "summary": "Parents Sue OpenAI After Discovering Son's Chats  Patch",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "The New York Times. . In the upcoming movie “Artificial,” Andrew Garfield plays Sam Altman, the chief executive of OpenAI, the company behind ChatGPT.\n\nOffscreen, Garfield has shown himself to be magnetically openhearted. In a soulful conversation last month, he talked about what he thinks is the point of the whole wondrous adventure of life.\n\nWatch the full interview: https://www.nytimes.com/video/podcasts/100000011343724/andrew-garfield-the-interview.html?utm_source=facebook&utm_medium=social&utm_campaign=dhfacebook&utm_content=app.dashsocial.com%2Fnytimes%2Flibrary%2Fmedia%2F764886503&smid=fb-nytimes - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZkFiMGVZcG1tcDhBUW1mNXBuT05DMWo4d0JqOW12SVpBTkFQbXlNSEZOUTJzSTFIQ29GYmJuVVhqd1pZNzZoNFNDQkhUWEpFZk1JOUgwN2hoQkZQR3k3T1VtN1Z3eW1pUkFrY0xPSjJ6RTZnSURYM1lnSjdpTG9OVUdHQlYxZk1FVFEzbVZnenNKRGVXeTdxT0VpZndDYU9tT1JMNDU1MmV2c0pjVkE3bENXbkN1S0xNWmdIX09fa3ZsbDJUc0diWnJJTjF5amZ5NWVRbw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T17:10:02+00:00",
+      "summary": "The New York Times. . In the upcoming movie “Artificial,” Andrew Garfield plays Sam Altman, the chief executive of OpenAI, the company behind ChatGPT.\n\nOffscreen, Garfield has shown himself to be m…",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "What Nvidia's credit rating downgrade means for OpenAI - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVXFJd3NvNHhpOXBHTVFSVVUtWjFocTZOUlRQdk1ORHVrVjBERkx2N1NfSUlsaWdTX2xtTGtWclE0RXhPeXV0dVh6UldmeHgweHd1ejgwaUR6NllTS0RYaGhwbnpSaUdWeUlVV0Zjb2VQWk5Md3p1V2wxOFBXSTVvaDg0dmp5VTFQc2U4Ymttd1VXM1JLbjhUSVI2eG0?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T16:29:53+00:00",
+      "summary": "What Nvidia's credit rating downgrade means for OpenAI  CNBC",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI, Anthropic and Meta Roll Out New Voice AI Features - Briefs Finance",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVBMcno5MXc2UHVsd2E4aGJYRnVwWmlmdjRrVnVRQWYyVUNJVDNUdnpkTTl1M2t5YWh0SWlaUHFqUG1BOVE1TXoxV3NkbHdQMEtIXzczU0lXUVRtcERnVWg4Vjl1ZjdIRGlnbTJ6NkRhUTNzR21CRGVrb1NGRU9mSWJDRHczdXV5cUNmYw?oc=5",
       "source": "news.google.com",
       "publishedAt": "2026-12-23T16:01:00+00:00",
-      "summary": "OpenAI, Anthropic & Meta Launch Voice AI  Briefs Finance",
+      "summary": "OpenAI, Anthropic and Meta Roll Out New Voice AI Features  Briefs Finance",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -33,15 +168,6 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "How Nvidia's downgrade in credit could hurt OpenAI's bottom line - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTXRoN3F3Q2FjdmlydXprQVRrdEYyWFJITE5mam5HWFRhLW5idk5JWG1lVEFmSUgxeW9RMjNpaUdrWnJNZXEzWTJzOGV1VHVyT2FTblcyT0lIZmQ4Wk9wSXRoLVNnOEhFYVpObGI2UllhUHg5YU1OX1E0NzJCVTM3dGpWWlhWQ2lmRWE5di1uTDlIdnRtMlNZVFhoY3FTUTkxWFY1YjlNakY?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T15:05:52+00:00",
-      "summary": "How Nvidia's downgrade in credit could hurt OpenAI's bottom line  CNBC",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
       "title": "Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did. Here's Why AMD Could Benefit - 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV0FqV3dHREtFMDRRQ1pTVDVUczlUUEZhWGNBR2ZfVXhpUkZpWlVpeEE3YkpWQ3JxRzBMcV90ZEg4Uy1MbTZnQm02T1YzeUthMUxWWUJuM3p3MHdxa0U0aE5oVVRaWmFtNnZpM1REakE1bEJYYjBEM2xwV0ZIb05qTkJacGl4QkVuaUYzT3puWUE3OTQ2R2RZVDNmVlFtbk5kZGQyckk2Uk90RmItWGpsdjRiX1ZPRlIxb3owY2w2Z0VsUV9wTGlMTWdsREg?oc=5",
       "source": "news.google.com",
@@ -51,11 +177,11 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "OpenAI's GPT-6.2 Cyber Discovers Flaws That Could Give Hackers Root Access to Routers and Firewalls - CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVldyUEZWSllLdTVCc0JoN1JEMWFBN1pjTjlMRlBWU2xpTEQxdFB3SWJYMTZhOUhkWGc1a3VtcHpGb2lodjdDWllHWFJKeFNwbTdubS1mWEp3S0U4bl9BZTdYVGJYcUlPWXNwSzFCbkk0dnYyd0JJ0gF8QVVfeXFMTks2RVg3b3NZX2JjbDZtYWF1LVJHbVVrRTkzSkZWZWpvVzhNcGdxOVBxdThpSW9pa2EtTlRiaFZXTTJwOVlDeGEwYnRVWHJ6SXNSVG0wcFRTMWNmSGpvbGhycDlWaEMtc0FsZmQtZV9qanE4cWJPVnVzU1pubQ?oc=5",
+      "title": "How Nvidia's downgrade in credit could hurt OpenAI's bottom line - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTXRoN3F3Q2FjdmlydXprQVRrdEYyWFJITE5mam5HWFRhLW5idk5JWG1lVEFmSUgxeW9RMjNpaUdrWnJNZXEzWTJzOGV1VHVyT2FTblcyT0lIZmQ4Wk9wSXRoLVNnOEhFYVpObGI2UllhUHg5YU1OX1E0NzJCVTM3dGpWWlhWQ2lmRWE5di1uTDlIdnRtMlNZVFhoY3FTUTkxWFY1YjlNakY?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-23T14:36:07+00:00",
-      "summary": "OpenAI's GPT-6.2 Cyber Discovers Flaws That Could Give Hackers Root Access to Routers and Firewalls  CyberSecurityNews",
+      "publishedAt": "2026-12-23T14:51:33+00:00",
+      "summary": "How Nvidia's downgrade in credit could hurt OpenAI's bottom line  CNBC",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -81,17 +207,8 @@
       "title": "OpenAI exposed to Nvidia downgrade: Here's what to know - CNBC",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFpWY3dybEllclM5ajY2M2dHWFlNRlNfV09tUEllOWZyMWs1LWltWlJBUzlGdFF0U1dlaGtIWkRvNXBsZWRpVGpJSlY5Mkx0djItUm93eUplazBEYmt4RnlCZ08zeVo4MnNKbTQ4OFpLUjZlM0pJREh1Nm91ZVJOaU8zWEhwYU94S1RXVGpDTXFkRURQN2RDMEhCel8?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-23T13:12:55+00:00",
+      "publishedAt": "2026-12-23T13:12:24+00:00",
       "summary": "OpenAI exposed to Nvidia downgrade: Here's what to know  CNBC",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI, Anthropic and Meta are racing to let users control AI with their voices - Quartz",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01VWRjY3hOWFdLcVlqRE9nYUFBMXk4WF9INS1YbXhoamhEU2Z0VkMyTEVkaFdaellaTHlrajJ0VDZxM2pXb1BUWGRTb29TaG9POUVFby0tQVEzRk51SWJpdWtOMFc3YzJG?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T13:12:55+00:00",
-      "summary": "OpenAI, Anthropic and Meta are racing to let users control AI with their voices  Quartz",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -101,123 +218,6 @@
       "source": "news.google.com",
       "publishedAt": "2026-12-23T12:43:20+00:00",
       "summary": "Apple Asks Judge to Dismiss OpenAI's Trade Secrets Countersuit  MacRumors",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI releases GPT-6.3 Astra with improved financial reasoning, judgment - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2loRkZHcXZ2Y192R3VnNlZpU2VpVnJJMFZHODNpUjdTcnNiNmo5d1djLUpRSnZ3a084V1lmanZnVUtJak00c3VuUk1fWW5HOTlnam9KOHlqSEdxNnY4SXNPNWxTUnMxQ0pyMEtJLVYxT0hIMUVLUGtoZTlDZjZvNWpteHFVY3ZyWVpWaHk0SFM1cVNyQmVXQ3MzbTAyZmozejJHTmxVeXE2Ul96SEJmLXE2S2VTdw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T12:05:21+00:00",
-      "summary": "OpenAI releases GPT-6.3 Astra with improved financial reasoning, judgment  Seeking Alpha",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T12:00:01+00:00",
-      "summary": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users  CNBC",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Safety Cases Now Gate Its AI Research - Technology Org",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkp6SW9zTlR1Nld5RkM1cl92T1ZwVzdPYkVBT0tVM3RwVUo2V043SGpUREJJbGJqODZHUzJ4X1UyMmJ2OHA2QkNZbk1mVzExQVAyT0N6UmxRc0dlbHJQV0ZxUklOdFIzV1prVkM4cVdUU1prcHE1dUR6UzlqZkhBejlYQ0JXX1RaYkxZOW1jQzV6dFNUakwzeWt2eXdYZWIyUzB2Zw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T11:47:00+00:00",
-      "summary": "OpenAI Safety Cases Now Gate Its AI Research  Technology Org",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI's cash crunch tests Oracle's $638B backlog - Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVk1Ja0I2eXRnTUhEaGVsQ2tvS1Z2dGRkeVhNeG5aM3JFVGtqNG1NcElqczN6aW5iNEtuTWVkVVBwOEFkSTZFQ05Vd3VmX1hZNXRJbmoyZDdTeWdsQXF0WW5yc3A3SGt4ZElxLWRyNS1SblRzcVUzVmMzY2Y4T1oybG5jNEZVcUZUVHc?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T11:45:45+00:00",
-      "summary": "OpenAI's cash crunch tests Oracle's $638B backlog  Dealroom",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "How to Use OpenAI’s ChatGPT Agentic Tools to Help Your eCommerce Business - Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSnVYWFVLVkVnS1hqaE9uUlUybDNkb011UW02N3hMbTBJZ2lIeGhxcmpYNHZjZnExUXFJUVJqaVFnSmthU19zNk4yYnlOb2xheFQ1VXJUaGZsVzFnMngybmVWaVpnTWtwbnBvRWl5eVBaSXZWXzJtNVpxdFF2UWpWU3JzaTBWSlVHZHRzVTFHRDZZV2hVLWRnZ1NPV3h1WFhXX19BNjZreDBQWlM2N0ZXbzJUZTBON2VxTzZHT3Rn?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T11:00:02+00:00",
-      "summary": "How to Use OpenAI’s ChatGPT Agentic Tools to Help Your eCommerce Business  Tech Times",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVjV1cFJHOC1BUWs1bGktRGQ5dFFEMk9UcjdSZGJZZVY3LTZIdDhETlU3YzU3NmRQb01RWFliT2pOdm9uWDZUZWFGaWc5MGxFbUppWXlXV2RVVGtJandJWDlTOC1EaXpwaDZLVVE3QWNOMm9YOVkyRDRVSzVycmtQQ054clZYeFBlWk95VDJlUWFOR1lTak13TU96dTUzcGI2R0hJOTJ6cGNXVEtBQVdLWGd1cnppR3ZmcXJqR0hnQjhhaGU1SU5NMg?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T10:58:00+00:00",
-      "summary": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat  MarketWatch",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Top Links 1324 Oracle-OpenAI doom loop? MERS in Xinjiang. Class realignment in German politics. Venizelos flirts with the camera. - Adam Tooze | Substack",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tSzUtUGdDSXZPS2loVlR3XzNjTVd0SWV3ODdyTTV4dUFka0QzdG1aWlh0Y0pvcWZjckt4UmRFS0FUZEhLYjdxVXRHMnBJUDJWR0xCTWdLVzJjM3gwZzljc0NkaHRRWWs5MUl4QVlGMUZRb254?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T10:50:27+00:00",
-      "summary": "Top Links 1324 Oracle-OpenAI doom loop? MERS in Xinjiang. Class realignment in German politics. Venizelos flirts with the camera.  Adam Tooze | Substack",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "‘We can survive off-grid’: Sam Altman has reinforced basements and a $2.2 million ranch power plan - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY29YV3JmMW85cHlrc3FvUTZ1S0RwRlp2bE9LWE5IMWQwdmJ5TU9SMG9rUy1rb1lieDJaQ2tPZzRDN3VpYlUzYnFIalo5U0k3N0dKMmtlOEZZR1ctc0dyU3V2MGU3XzE0aUNrMjR2SzlWTl84OTNsLS0ydVgyWXM?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T10:09:00+00:00",
-      "summary": "‘We can survive off-grid’: Sam Altman has reinforced basements and a $2.2 million ranch power plan  Fortune",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman? - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oejdLZjBGZDJqOVNLR3N2MXpfa0pCNkt4cGR5RUVCN1RlNjJWSFVLN3FzVjdBRVpZX0FpTzI1anJHOGVDZVgwNTJHMTlRTlltQ2lSdmh3X2UwSmI2VlJkRmZTeW9jUVBnRldNQTJNMEMwSENiTUdIOEtJTmg?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T10:02:00+00:00",
-      "summary": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?  The Guardian",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI, Anthropic pump out new models despite rising dangers of AI - TechTarget",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0Q5T3JsRjZ6RnR0ZjlocXRZODlhMV9oQVpVNk5rTEdnQy1aZGl0X0dXb0t4cERZUmZzNTVPUWtpVWh4MGFlNFo0cDNrSl9iV3lVMnFySHM4WkdBaXhyOXVkNUk0RTh4OHJMYVdzbkYtcUJhX1hQTGpPbFdqRFoyWkpGdmdTcHMtWHk5SzJhRGF5RXhlU3Rwd0RBZUFZT05CRWZua1VXeFM?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T09:21:58+00:00",
-      "summary": "OpenAI, Anthropic pump out new models despite rising dangers of AI  TechTarget",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI requires an approved safety case for every research job that runs a model, discloses 41 pauses - CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVU9rRkhPN0JVM1J6azVZS1JEYzV3YzlURmhWelpXNXF3eGNROEJZVjkxTnNjUTRsSm8xWW1uLWxrRl82MkhWakQ1aHVSOTZwS0ZyZWFaMUdCVVpmNUlTaEpXSGNCU2FpUFdacXJIZURCaVc0bHdBbElUcGVyRlJRQnd0NlFtdlk?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T07:09:47+00:00",
-      "summary": "OpenAI requires an approved safety case for every research job that runs a model, discloses 41 pauses  CASRAI",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race: Report - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUFqUUdSV2N5Mlk5bHJ0S2taNV9wVHdUVTNWOW9fRXRQSF9NWnotNW1pSG5wT25sZlVGU2FTRTEwVWZSQjNyNlJVV2RlOXRDcUdkX2NqdC1RVDZjMDAyaVpZQ1E1aW8zMGxSVE5qcW9vaFlESXJ3MmVHczFWWExBclJ6SVpfbW9ZcUh2d2prYlFFX0FWMHpKelVOcTMtRWlKQW9IQ3V6T2Y4VFBUQWoyeGY5WXBGYWZGWmN1VTBZckFIRkc4VGFNZzZn0gHPAUFVX3lxTE1MNlBpcnMzVThWOVpZU1BRY1k3N3hKdkVCMnUwc1M4VDdKd3NiclZKYVVfMVZGT05wUy05c1dsYmlYdkM2QWlIYXNXcUd0cEhlNHBJSUMyTGNVZ3d0Y2I1SGJSSjdBMlBUc19tdUhvaDYtUVh6bk9TdnJnQ2FLcGRzT1gtQ3A0SEEzbjEtaVlieDJORlRQVG1iS3ZnWXVYWGJ3dXpmdWV6VjhDU29qUjJCSFI1eWdfMWhFQWhwTjc0c0IxenNwaTFwc2V5RGYwWQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T05:38:54+00:00",
-      "summary": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race: Report  Firstpost",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Long Lake ships specialized agents in a day with the Agents API - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52bEJrOXpnbVNfSGpEN2NvQzFMVllvR0NhWW1hQnNLX3dQdll5N29iaEgtWnJ0dDFmOEptTWwzcHBDR1N6RGxaVktRWGY1S054UG0tNFhWdGE2cWVLOVludzFhS3UxS3BBOTkzWENYdld4bmpr?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-23T05:13:19+00:00",
-      "summary": "Long Lake ships specialized agents in a day with the Agents API  OpenAI",
       "topic": "openai",
       "topicLabel": "OpenAI"
     }
