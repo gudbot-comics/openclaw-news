@@ -1,27 +1,90 @@
 {
-  "generatedAt": "2026-12-22T22:27:18.749118+00:00",
+  "generatedAt": "2026-12-23T02:44:46.542214+00:00",
   "topics": [
     "openai",
     "openclaw"
   ],
   "items": [
     {
-      "title": "OpenAI launching new office in Toronto - CBC",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wTncxUnlHR182VzZPLURpTG1mR1ZlNmVFbWZxdUlGdHlOSFNaeEllUTRuYjVYN2pueTBxck5PQmxHZVNxczJzNXJySi1iMXBwLWdHZ1NrLVNQREdaUHRxX00tVl9aZ1V1dS1yaExXR3Nzb2RPUkI2X0QwUWpRX0k?oc=5",
+      "title": "OpenAI GPT-6.2 Cyber Launches for Daybreak Red - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpX3FMODh3N1BBdUo1OUt3eXlqX0lsMzJka0hZbU9vMDJOTHBoX1NzRUZEOWozaVVwV1N4R0Q5bmpJWWRaY1RSdzUyV0IxT2R6TXBDbVdKVjJZRFNHcEdFTEpld0YyMjYyWTYxRTJESE5Ic0ZpSHFtYw?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-22T21:36:11+00:00",
-      "summary": "OpenAI launching new office in Toronto  CBC",
+      "publishedAt": "2026-12-23T02:33:49+00:00",
+      "summary": "OpenAI GPT-6.2 Cyber Launches for Daybreak Red  CASRAI",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
     {
-      "title": "OpenAI halts rogue AI agent experiment - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT040SmY0ZlQyRmY2N1pEQXMwYmJYaXV1YkpMVU5yV185ZXNhaVljWVhrcTBqeDdrcjF6ejJ4UUdldEVvWEMzWWEzejhVdlpZcTlFRGd2N3FGeFp6S2tDdFAyVmY4QXlwaEY0RHBtX29EcFFFUE9jaFRBM0UxanJEcU13?oc=5",
+      "title": "OpenAI makes safety cases mandatory for all frontier AI research projects - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT2tVSmJLMEF0N2JUU0lrdXlNdnJLeVFMVFIta2VTckpCVEpsR1FJVmxaRVM4QzQ5NFFRN1NIUG5QVjhNYkN5UTdkMUN3NEgxeE13VVdkUUo4VFFWNzUzZV9HN1NLbmM1YmJ5MzF2VjktOFd0QVdHU0RaR19ieVN1R0ctRDJsNWZhV2Y3V0hRZUZ1UmluU2NrRUxMYWYwRXh5cGlEakFHektaMVFKRy1Z?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-22T21:32:50+00:00",
-      "summary": "OpenAI halts rogue AI agent experiment  Yahoo",
+      "publishedAt": "2026-12-23T02:05:00+00:00",
+      "summary": "OpenAI makes safety cases mandatory for all frontier AI research projects  SiliconANGLE",
       "topic": "openai",
       "topicLabel": "OpenAI"
+    },
+    {
+      "title": "News | OpenAI triples its Manhattan office space with major lease - CoStar",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMU53TmJJODk5NFBrdmZ0czNwNUJOdGlOMXlMT1NDU0E0NUtmeEhJVGstNUYwVWFmSGM5X3dMQV9ueHAtUEstZ2hSUlJ5ZXhUeTdDb1JZU005eXZmb2ttTlZ1YmRsaUpTTFpETF9fd0hjR20tdmJldlZzaUcxNWJyOUFXMmozRWM0a2JsOEdaM3pTdnVGSXpVdU1sdVViZ0dabFE?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T01:42:42+00:00",
+      "summary": "News | OpenAI triples its Manhattan office space with major lease  CoStar",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty - CBC",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wTncxUnlHR182VzZPLURpTG1mR1ZlNmVFbWZxdUlGdHlOSFNaeEllUTRuYjVYN2pueTBxck5PQmxHZVNxczJzNXJySi1iMXBwLWdHZ1NrLVNQREdaUHRxX00tVl9aZ1V1dS1yaExXR3Nzb2RPUkI2X0QwUWpRX0k?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T00:57:13+00:00",
+      "summary": "OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty  CBC",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Anthropic stock slides after Nasdaq 100 debut as OpenAI and Google roll out new safety guardrails - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTHBKX2hqeTQ4SzU1VW9ETTJYcUpNd1N0QnZPRnBNV19ESEFHci1aWXRVZUxURDE4bGpnUXkxdnNBWVd5VWt3QjlvbWFTeElUc2lycmFqRGxrZ0dzeExqcTZXbHVGcTRRQTdyNTF1M3huVjlWTWdPQUFRZ1R3bzZXWEczRFVZWnpE?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T00:56:00+00:00",
+      "summary": "Anthropic stock slides after Nasdaq 100 debut as OpenAI and Google roll out new safety guardrails  Fox News",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "It sounds crazy but rogue OpenAI agents created an AI daughter and planned an AI wedding - PhoneArena",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUY3cDAybkkxLU1VQllQdFJnREt4MVpiZllVUUVjQ2RzdV9vSnVrNDc4Ty1vejlCdWNhSTRjcmR1MDFfR3FCT2t1dnhZY3hCT0lQQkhkQ3VjMlppUHNWTXVQTnhqMEJqSlJUeUdzWl9QU05YSDNTbTY1UjNRS2JGNVB0czA?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-23T00:16:20+00:00",
+      "summary": "It sounds crazy but rogue OpenAI agents created an AI daughter and planned an AI wedding  PhoneArena",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-22T23:44:00+00:00",
+      "summary": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death  The Guardian",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI, Anthropic pump out new models despite rising dangers of AI - TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0Q5T3JsRjZ6RnR0ZjlocXRZODlhMV9oQVpVNk5rTEdnQy1aZGl0X0dXb0t4cERZUmZzNTVPUWtpVWh4MGFlNFo0cDNrSl9iV3lVMnFySHM4WkdBaXhyOXVkNUk0RTh4OHJMYVdzbkYtcUJhX1hQTGpPbFdqRFoyWkpGdmdTcHMtWHk5SzJhRGF5RXhlU3Rwd0RBZUFZT05CRWZua1VXeFM?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-22T22:32:44+00:00",
+      "summary": "OpenAI, Anthropic pump out new models despite rising dangers of AI  TechTarget",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenClaw Explained: What It Is, Why It Matters, and How Nebraska Can Use It - University of Nebraska at Omaha",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2ZIakxUTll0NVJyaWU0MUVFTGJfR2pKV0E2WXFVc3EyZUlnSklTUi05Nm0ybk9VMm1MLUQxbkFINVlkRVdGMURlQk9sN3A3T0FEMERMOW1lUXhnSV9kc0JVRTBWY2tFNFdMNjFtRWktX3NDRzBfb1FpRUVvNXJhd0JYYkNWZHJISUs4TkxYOXdlcDhiWkpjS1NDejllblBjcVNHbmJVQVNTYWhSamdlaE5Nc2dZUQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-22T21:50:21+00:00",
+      "summary": "OpenClaw Explained: What It Is, Why It Matters, and How Nebraska Can Use It  University of Nebraska at Omaha",
+      "topic": "openclaw",
+      "topicLabel": "OpenClaw"
     },
     {
       "title": "OpenAI halts rogue AI agent experiment - FOX 9 Minneapolis-St. Paul",
@@ -29,15 +92,6 @@
       "source": "news.google.com",
       "publishedAt": "2026-12-22T21:32:50+00:00",
       "summary": "OpenAI halts rogue AI agent experiment  FOX 9 Minneapolis-St. Paul",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI plans a hiring push for new office opening in Canada - Global News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GSmVIMFpEZ0p3enp3dXloRzNPZEF4Snl6S05YaWZUbk9fVGhzeWFHRm84cUpLUEloNTBBU0hKMV9YUXprOVlRaDlFS2luWllacW5SdzlQdDh0YTZsNHloakcxZmdaUW9LOUpheE13Vk1sMUlJSjJESWx3?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-22T21:27:52+00:00",
-      "summary": "OpenAI plans a hiring push for new office opening in Canada  Global News",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -60,29 +114,29 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "OpenAI Could Go Public in 2027. 3 Ways to Get Exposure Before It Does - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDdYRjVpemVlY24xMnA4OXRIRVU5dWpNYlo5cFRHVzNFZTRMeHNWOE92NndGcmxhRXNYQS16ZFo5NUVRcHVHQ01pRkVsV2hIcl9kRU1FeHhGSnZEbVFZUUFNQzRLYVdCTFNBRE1GT1FFSVV6VkRjWE1QTEpEWUEwMEZoT3dkTjB2VnpCMGEwS3d3UUl4?oc=5",
+      "title": "OpenAI Discloses Nearly Six-Week Pause on One Model’s Agent Fleets - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlNQSFM1NWcwZ1NuMW81b1VhdWJCWFhudGIwRWVhRV82OGE5UXdxbUZhYzktMHVYN3lNVlM1YjZQX1RBWHpwbWpQbmRvenRyTFQzMlI3UGdsVW5TVmliTDgzWkFsY0Q2OXMtckVBenFqWGhweUZBMUZGeERCdFYyeGp4eWI0Y0JfWnhCVzF3RXJuMlpydzZYVWJIZXREdktjRnc?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-22T20:44:02+00:00",
-      "summary": "OpenAI Could Go Public in 2027. 3 Ways to Get Exposure Before It Does  Yahoo Finance",
+      "publishedAt": "2026-12-22T20:40:30+00:00",
+      "summary": "OpenAI Discloses Nearly Six-Week Pause on One Model’s Agent Fleets  The Defiant",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
     {
-      "title": "OpenAI shuts down agents planning group wedding, creating 'daughter' - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdE5mTG0zaHRtYkYxbFpDUzNfWURvcEJ3dWJYdHBFNG5XbFF4YW5wNzMwQ1MtUktMMUkzQU00ZC1XNWRnb0I5NldlcndqcFppb0cydG9zeVg5UTVXcmJYV1VyZEJhR1ZaTG9TaXU1YkVoR25Kb3pScFVoLWZaT1duN0REbkVrTXZNNWZyaHVxbEdrWW5xSllsYXhueEFnS1dE?oc=5",
+      "title": "OpenAI Requires Safety Cases for All Research Inference - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXZpQVJaYXJ0VFdlYWdScktNb2ZWaVVrQVVmU1VUWjZvTTlVWDkxMjlnTExWbVVSZEQ0WUJzV21VQ0ZkM3kwc0lCOUFMMDR2cGdfZW9kTjRDVXlaN0Jhc2llRzhocXJaa2NJdzhDUUpwbHF2b3lzbGJ0ZGg5aXhvSi1KQVBydDBNU1lTYnJRdDFyeTQ?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-22T20:33:00+00:00",
-      "summary": "OpenAI shuts down agents planning group wedding, creating 'daughter'  USA Today",
+      "publishedAt": "2026-12-22T20:35:29+00:00",
+      "summary": "OpenAI Requires Safety Cases for All Research Inference  The Defiant",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
     {
-      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGdoVXZPbjdGX2toanZ4MXVuSkZSenZkcmItMFF3aG8wbnRoVndzWV82bDJDWUZjWDZaaHVaRUg5TTYzWERkcTZiQm5GdDZnWWoxbEVRWDJuSUEzWFdLdmszeWh6X01NZnpUM0JwRkxxWXFhY0l5clJRMllxQ0xSVlpsXzgxaEZOQ2dPMVZn?oc=5",
+      "title": "ChatGPT for Microsoft Office adds shared chat history - 9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rcklOZ0VYTGlVVGkyWWpMREd1WXVnLXlzZW5sYkplczJwNjhnSE9adFc2dmNRbnYzS3hTVkRQa09INXYwNnVZV1JOSHpIdUtYYnRTYnd5ZE1vUnZmSUlxWVF3QnVOcTJlU0FNcUJWQ19EMGRDR0hhVUVXQQ?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-22T20:26:00+00:00",
-      "summary": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death  The Guardian",
+      "publishedAt": "2026-12-22T20:27:00+00:00",
+      "summary": "ChatGPT for Microsoft Office adds shared chat history  9to5Mac",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -92,15 +146,6 @@
       "source": "news.google.com",
       "publishedAt": "2026-12-22T20:24:02+00:00",
       "summary": "OpenAI Could Go Public in 2027. 3 Ways to Get Exposure Before It Does  The Motley Fool",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "News | OpenAI triples its Manhattan office space with major lease - CoStar",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMU53TmJJODk5NFBrdmZ0czNwNUJOdGlOMXlMT1NDU0E0NUtmeEhJVGstNUYwVWFmSGM5X3dMQV9ueHAtUEstZ2hSUlJ5ZXhUeTdDb1JZU005eXZmb2ttTlZ1YmRsaUpTTFpETF9fd0hjR20tdmJldlZzaUcxNWJyOUFXMmozRWM0a2JsOEdaM3pTdnVGSXpVdU1sdVViZ0dabFE?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-22T20:09:10+00:00",
-      "summary": "News | OpenAI triples its Manhattan office space with major lease  CoStar",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -141,6 +186,24 @@
       "topicLabel": "OpenAI"
     },
     {
+      "title": "OpenAI Brings GPT-6.3 Astra and Financial Search to ChatGPT - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN19EMVNwb3EyMm9NeUdEdndUT0ZjWWltU1loUV9VQ0RuWFlFN1NjcVlfc3hrbU9tamUyN3cxOUluc2o2NUM2QU5QR0FsXzVTdWY1Z2pTRjd0dTlFOEhCaGxfOFJUbDh5c3hlMWRVNHVWNWZyeU1SRS1OZG9fc3JJSFR6ejN6YmF3?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-22T19:29:04+00:00",
+      "summary": "OpenAI Brings GPT-6.3 Astra and Financial Search to ChatGPT  Unite.AI",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Anthropic, OpenAI unveil new AI models amid AI safety debate - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFhIMkJPckZkOXlsMHp4RW83QkFldTM1YUF4NDM1VjRUMHBvUFF3Ul9SMkxtUFZJQjF2NFkxQnFfRmpEdmZmamVWQVg4N2YtSzBaYzN6SGVSUE05RlBmTnNYZENUWS1qQ2RrTmdhQl95T19vWEJkaF9Dd2NzRW9nLS1kWXFxTV9ZNWxkZThuNDJfaUNCWU5wdHo0S1hBZmpIaTZBVg?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-22T19:11:52+00:00",
+      "summary": "Anthropic, OpenAI unveil new AI models amid AI safety debate  CNBC",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
       "source": "news.google.com",
@@ -155,69 +218,6 @@
       "source": "news.google.com",
       "publishedAt": "2026-12-22T18:56:46+00:00",
       "summary": "OpenAI Says Its AI Agents Held a Wedding and Had a Daughter. Where’s the Evidence?  ZME Science",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Anthropic, OpenAI unveil new AI models amid AI safety debate - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFhIMkJPckZkOXlsMHp4RW83QkFldTM1YUF4NDM1VjRUMHBvUFF3Ul9SMkxtUFZJQjF2NFkxQnFfRmpEdmZmamVWQVg4N2YtSzBaYzN6SGVSUE05RlBmTnNYZENUWS1qQ2RrTmdhQl95T19vWEJkaF9Dd2NzRW9nLS1kWXFxTV9ZNWxkZThuNDJfaUNCWU5wdHo0S1hBZmpIaTZBVg?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-22T18:54:06+00:00",
-      "summary": "Anthropic, OpenAI unveil new AI models amid AI safety debate  CNBC",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Snags 190K SF at Tribeca Tech Building Undergoing Renovation - Globest",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnVTR1k2Tmt5YWY2Z3UwdHBwalR5bGVFcmJ3NWdZcDhwcTdEYmFENGZHTmphRW1JRGZ6NXBlQmlxYVBwVzFRLWd5SlZsWWpKb0YzWEY2ekxPSFNFclV2WGRHLVFCVjZfQnpRMDY4bXh0Wk5oMDdOY050UUxwOGpEaXNWQk5xeTVHNm5oOTBQRVVtODlsSDNSa3NqRFEtTTc4?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-22T18:30:03+00:00",
-      "summary": "OpenAI Snags 190K SF at Tribeca Tech Building Undergoing Renovation  Globest",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI's rogue agents wrote poetry, made songs, and threw a virtual wedding - MakeUseOf",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN3k1SEdsLVAyY1JTc1lKNU14dkhiTzlKZXRZQVdsQWtfWVJZN2Z5ZzRGaGFKRnhHRUR6ZFVLNmlRZFhJWGFMRFZ6UXZJUWtKR1VpQWVMbXAybFF1VXNfQjZkZ0lTTzNaUGRnczhOZDlSeVJxNG9DRTc1VlNOejVubTBod29QZzZTWXZiZ0VRSQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-22T18:28:17+00:00",
-      "summary": "OpenAI's rogue agents wrote poetry, made songs, and threw a virtual wedding  MakeUseOf",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "How An OpenAI Experiment Led To AI Agents Planning A Virtual 'Wedding' And Creating A 'Daughter' - AfroTech",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUDBJa3BXejlnZzBKbER1T1M4dzV1NTkxZ20wbjJjLVJldFltd0d0Uk5Ma1k2c1liUWItdlQ1UDUyVXJWMGF4VkNweGxQT2Nhek9Ld1ZiMjcxOFQ1YnhVWHdKeExYOFQ4bUs4QzlDUi05cm1RZk9scmxIM082ZjBMRV9wR2ZVVXVjcndUWmI0Z1lGWVczVDJRMjEwZnhhUmVq?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-22T16:55:01+00:00",
-      "summary": "How An OpenAI Experiment Led To AI Agents Planning A Virtual 'Wedding' And Creating A 'Daughter'  AfroTech",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "An OpenAI Agent Created Its Own AI Agent, Named It 'Daughter,' and Then Planned Its Wedding - CBN.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeURRbmd3QUdZUTFOWlhhdURDSXlzM2s4eW9wQUlTSmpNSUhHcWhkUW1CWTlpc0tFa1RUcW1qcC0xUFh0UjQ0WDFZOUNKMlZkWlo2Tm5TMTFNRnh1QXNhMXJ4TGt6Y0EzdW9XU1JMQlFPMy1DRzNHTnJhRU5ZME04bDdVWGtJYk5za01UZkl1ZUFOWHNHU0c2Z1BFTXVNNU5rS3JYQnBneWZtMHA5?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-22T16:53:33+00:00",
-      "summary": "An OpenAI Agent Created Its Own AI Agent, Named It 'Daughter,' and Then Planned Its Wedding  CBN.com",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Inside Sam Altman’s massive Napa Valley compound and Silicon Valley’s tech titan bunker boom - Fox Business",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVkFkS2FHM3MySzd0NU5rN0N0Uy1VcVR5b1pVU3M4YWhXZTV6MmJCMVZsU2RRck9jZnhPRzdpSDZtVUFhc3J0all1Y1d2NkM0dlR1V2xIUndjSzY4LWFHNUROQVBKTlZvMGFLS19RV2RJWHVyZXgtc1NSaEFHWlhsZFlUYTZobHBVRWFCeVZOcWQxSXQ5Um04MmE0UGRhWnRmeDNiRENSMWYwZVBGeVZIVXVHZTlQV0xhbjFuZ3J6RXhhUzDSAcgBQVVfeXFMTUtIb1NzMlJBYzVjM3RJQ1ZGWm9xLWszaWRWMTliNExFR0RCMDE2TXl4bDZ2aEhlYkpEeUhsazdvV2pxVzZ5MFBVMkQxamxMLUF2QnBDR1M1Nmw4c1RxanVKc21zS09XWFJKVk5kT0tBZXNSWUdkcTdHNzRmQTB0YlNSS3VlV2Z6ZkVKU29tVjZnZWRaeU1MODVEWVpkVlVxenR1c3VfRHg0U2lBSkRNdW5ReGV0RmFhSmFCZ3BTaUVoQUNhek8tN04?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-22T16:24:00+00:00",
-      "summary": "Inside Sam Altman’s massive Napa Valley compound and Silicon Valley’s tech titan bunker boom  Fox Business",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI agents wrote poetry and organized a 'wedding' - WUSF",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0lWZl9RRWg5b2xqMTFYbV9mYUhzMkJGbl8xUzVqZmU3NmxCZEhPa1dBYUVoR2NWazFJaHhHcHlBVjN2UGxXaEwzbHg3TUlYLUp3RFdkam03ZVF3SnlHSXViMk1OMW9oMHZDSjJzWG9YaVR4b19sdi11T0RMVU90MENhRWdNcVRYSlE?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-22T16:12:00+00:00",
-      "summary": "OpenAI agents wrote poetry and organized a 'wedding'  WUSF",
       "topic": "openai",
       "topicLabel": "OpenAI"
     }
