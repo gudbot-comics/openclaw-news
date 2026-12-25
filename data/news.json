@@ -1,16 +1,106 @@
 {
-  "generatedAt": "2026-12-24T20:53:28.679524+00:00",
+  "generatedAt": "2026-12-25T01:00:56.409155+00:00",
   "topics": [
     "openai",
     "openclaw"
   ],
   "items": [
     {
-      "title": "OpenAI revives AI model whose bots held wedding, created a ‘daughter’ — after finding rogue employee ‘circumvented’ safeguards - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZDdZNXNxYWlkeEZibnhaRjRsNEVzdjhiNUYzc0VBaG5qUDZoNWt6cjg2bVRyYVZRLXdCS3NsNmNIOTA2NWcyX0FrY05MOWZSMEVEZ3p2SDFkTU9RQ2h0MGMtUWMwMzQxR0JsUkp2RTNqdlA4YTd6MW1zNXdNSG1faXhOQlZvVGc2UmVwMGV5WWM?oc=5",
+      "title": "Trump plans to sign sweeping export control bill - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-24T20:26:20+00:00",
-      "summary": "OpenAI revives AI model whose bots held wedding, created a ‘daughter’ — after finding rogue employee ‘circumvented’ safeguards  Yahoo Tech",
+      "publishedAt": "2026-12-25T00:23:00+00:00",
+      "summary": "Trump plans to sign sweeping export control bill  Fox News",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI releases report on rogue A.I. agents - WHAS11",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXBic1Y2UHFHVFN0Tm5mUzlfYndPeWdJY2tVcTNuTXBzNVQxOTROaDFGcEU2UlNzbnBodHVLSHhjaGRmXzM4NEtIS1F5cHUxZ1Bwb1A3TktNN0wzMUlIZ3NvUDdLVHNZM1JPQ3RyM2RnS3FLcFNlSG9tb3NkbzZLc1VfVW16akVVY2lJR1REU0I0RGprQm1SUVdWSERCX3laYzNqQkNScFktbl9ROWlkVklHNndkV3F4dVRPVVBRUlpLMXFLdXQzVA?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T22:26:00+00:00",
+      "summary": "OpenAI releases report on rogue A.I. agents  WHAS11",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI says its model helps solve another major math problem - Semafor",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHRIb24xWGRKemRSakJfRDBFaTJKQ1BmdzhfT3VBRWdPUE1Sb2llMExKNVNGejhHN2RpMWV1dWFmS2t5T2dUUTU3a0tMU0VyUURLRWg3TnZBXzBUekJUZUx5T2V1YVF1bkNlRkxRSk1JbjNrSUQycXUyeHQzcWdLcHR0WkZLQ2pMOGd0VUktVHNqWFFNNDVyX2hUOENhQ3p3ejdsOGJB?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T22:19:00+00:00",
+      "summary": "OpenAI says its model helps solve another major math problem  Semafor",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T22:12:00+00:00",
+      "summary": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work  WSJ",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI releases photos, details about its AI group wedding - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdG5KcEJtejVIaExpQ0JLTm9UdzhtelJzVFhGV3pZNzdYN01UU2VSUGtqakd5X1ZIZ3NZYlAtS1htR3AwdmQzQ0pjLXN1U0JrWFNoYzQ3MnNNbG1JQ2ZaWnJ4VzNhNVhzTHFLdHl6cTlWaS00VWdvSHc5NVJtcVVpWnlLbmxlZ0VoeHltdkpPM0tLdw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T22:08:00+00:00",
+      "summary": "OpenAI releases photos, details about its AI group wedding  USA Today",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI's Sam Altman calls for federal agency to regulate AI - ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mYy1UNUxlN2lxSWFvcHhZamFYSmo3MEhjVWFwSGV6VmJuS1dfeVlFSUtnb09ZZEsxbExEWkZ3czR3MVFkV3JYVVU2aHNQdlhLZWc?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T21:26:25+00:00",
+      "summary": "OpenAI's Sam Altman calls for federal agency to regulate AI  ABC7 Bay Area",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI resumes use of experimental model that organized AI agent wedding - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclhBX244RXZDMXFrSWltVGhudnVKWFBFOWlYbl9wb3VvdHNYWU9OZU9TZmlRb2lrOXIzSXU2MDFSTUVuQzFYN2RZV0hVSW83YURJdXNOdGtVeEo1ZHVkNGUxc2h5bmhfMjFNM0ZHY21pVm10c1VVUUhJd0F6dl9JQl90Vy13ZHRCSVlrODIyZkM1QU5TNUh6cVRjNTk0eGZMd2RGQmtKR3c5U1BvV1E?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T21:09:00+00:00",
+      "summary": "OpenAI resumes use of experimental model that organized AI agent wedding  SiliconANGLE",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVJoT2x2REFTUXEyZjVhRUVqSmkwdEVvMU05MkFTWXVpbWZmS3RkZ2tTb010UVIxOGRVbzMwTndSa3FpNGxSNlRFNjROX3FESXBuaXRqWHRjTHN4NG5lbWR6d01HcFUyRkdja2tGMEU2R1hxSWJHeUpBNzY4WEJHQVlfS3JOck5xbjg1VDNBUVVQbkxkcHctbXUtTlVnSjJLenFxcDV4MUZCRGFseVhVNWU5UUE5bDB0?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T21:03:00+00:00",
+      "summary": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’  MarketWatch",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’ - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcFJ6UnAxd0prTVRCSGEzNlllNUEwQ3NNcU52RFY0bWN5Q2hYLUU0cGVocEVKdkVncmpuNTNQXzA3WWVlWDNfWjFLSlNmRzlRZ3FTSHBVbnhySUJrTm5QbFd1aE1Ba29NUEFzbFpYUFhLRWtWamdpX2FFbUZWd2RONk0yMUtIdEZ1UEN5QncxVjhBOEVqOGlkSklzOVFMeHF6ck1uWl82d0Z5d3RaOW1OaS0yNjcxQld1Q2dqQUt4LUJpTHM?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T21:01:00+00:00",
+      "summary": "OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’  New York Post",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Amazon dumped $45M movie about OpenAI’s Sam Altman after CEO Andy Jassy screened it: report - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNThlX0tXTDhOSVMtX1h5UFByOEg5ZnNYUFZPMWNVeV93b1pFZ2lEdlFQS0pUQks1T3hxNFdDd19sWkJPTjBEX3hSeVpIbVE3NmRSMUUyZW9QNzlZeEZpT25NVDFJMnR1RF8yYTVfZ3ZwVC1aRC1GbVFzUTkyRlh4U01ESFNnWlJfYzJ2Yjc2ZE5KY2NYcUxXQV82Y2R3dw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T20:54:43+00:00",
+      "summary": "Amazon dumped $45M movie about OpenAI’s Sam Altman after CEO Andy Jassy screened it: report  Yahoo",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Amazon dumped $45M movie about OpenAI’s Sam Altman after CEO Andy Jassy screened it: report - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2NWMlhjYVl1ZDU2YnFUaUdDWU8yMGg5OW1xZ3NGdlZlMGxoMXdiM2JkRFFjT3E5RUM3b2RaaUN3TW1sVnpwbUFUay1PWE9Oc0RSUERCRzVsSXJrMkpzM0tZR0lQUXNKSXdCT1AwRUNtZFF6Wng4RkN1S2VDNUp4UlpZNm9OdFlNazA0TzhYZ1RYUQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T20:54:00+00:00",
+      "summary": "Amazon dumped $45M movie about OpenAI’s Sam Altman after CEO Andy Jassy screened it: report  New York Post",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -27,7 +117,7 @@
       "title": "OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorized Web Access - PYMNTS.com",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMTItd1h6Y1FncWF5dVhneXF2Qi1UNC1JcU9JbGNUMnRNdG85WDZzcUkwWjNlWFNDQmVoQ243a2pqNC1hcktOcG9FbXF1aTcwQzQ3Q3BuY3d1c2w1N1lkRGI3MEhUejQzWU9JbUFGRWJjWWNWMDFyUWJNekRZYkdxYThnX3hRN3RaMnMta1hfQUtTNHFWdU9lcXB5VjVTeE9vams5Wlk0T1NLRk9YYXhOdXUtcTkwdE1tUFI3eUZLRkpPcmRGWFFZMWNsczNpb2VsNWxDcmdQVGlyOGxObGc?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-24T20:03:45+00:00",
+      "publishedAt": "2026-12-24T20:08:27+00:00",
       "summary": "OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorized Web Access  PYMNTS.com",
       "topic": "openai",
       "topicLabel": "OpenAI"
@@ -42,11 +132,29 @@
       "topicLabel": "OpenAI"
     },
     {
+      "title": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2N6bkFBUE9ScjZjZURBRFBmX25NSU03OG9Fb2YwcDUybHFtNkNYMjJsaFBlelpVcHF2cFVzM2pRTWx3MVBKandERnVHTnQwTDB6NVhVYnNHYVZyUWxKVnZZaE5lMmtnWnhobF80YjBIeVRhTks1M1hGQkV4ZG1ObjR0Z2Jxb2pQaEZQNWpmekhsMGhaZXVkUjJjdDdBa092V2J3WW5YcmtRN0NYTnpJLV9ia0ZodTd5ZHlPWVluM2d0TWxZSkpWWHZKcmFJRFI2ekFna0E3eGJnTTJXRGc?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T19:45:08+00:00",
+      "summary": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference  CNBC",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
       "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
       "source": "news.google.com",
       "publishedAt": "2026-12-24T19:09:46+00:00",
-      "summary": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding  The New York TimesOpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference  CNBC…",
+      "summary": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding  The New York TimesOpenAI resuming internal use of AI model that planned wedding  The HillIn defense of OpenAI’s anti-capitalist…",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Gives Experimental AI Model Another Chance After Pursuing its Own Goals and Planning a Virtual Wedding - International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOEVuRkdwZ0VyaHZyZ2Yzc2ZhaUd6dVIzek9pWnlObDZieXdDdGIwdlhRX0FhRE5HT0NEY2dqbnVleXhrTnZJR1VVYkNjcjBTbXhrYUxqRktUdXp2bDc5TzhFWGZFWmZNSjRKcEVtR0VxZm10d2NrYS01bG9ZUE9KT1k2UQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-24T19:03:41+00:00",
+      "summary": "OpenAI Gives Experimental AI Model Another Chance After Pursuing its Own Goals and Planning a Virtual Wedding  International Business Times",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -69,47 +177,11 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "SEE IT: OpenAI Shares Haunting Image Created by AI Agents Who Got Married and Made Their Own ‘Daughter’ - Mediaite",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUTU0eGxFME0wbXh5dXh5WkMwZG9GTHFieTVCV3dfcExwZ3RhTV84d1NLUGJSdXVnTS11VUd0NkJXdDY2R19QZFpnTXphUnFrdGJtcTI5QW5IbnFmQWtuQ3h2Nk1xY0xTOUNUWTRtNmMySUNkUGNsTE94cENSVVNsWi00NjctWGxiMU8xbk9MU2NldU5xajJYckR3M19JZ0IwLWp5N1BablNjRVJsNDRKNnVsNk4wZWRlNVh2aGR3bE9ieGI0RnJJR2FEOEpOOWQxeUZR?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T18:34:00+00:00",
-      "summary": "SEE IT: OpenAI Shares Haunting Image Created by AI Agents Who Got Married and Made Their Own ‘Daughter’  Mediaite",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
       "title": "OpenAI Releases Images of AI Agents’ Bizarre Virtual Wedding - Newsweek",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMTFZbjhLNTI3Y0xSeDdSSmpQR2pfMkVwT1NQd0NkY2l5enE1OTV3S2paMnhfS2tDZjRSZnMxaVV4bDV3c1RndWN4dDlQSEROMFVhamtOc25scTVMTzB5TGo5dVotcHgwTVNmRDJyNGVBMFd5QWljWXR0NlExTXM5c01iY2ZBRnZXYzNBNXBsX211SXlYU25kTw?oc=5",
       "source": "news.google.com",
       "publishedAt": "2026-12-24T18:20:00+00:00",
       "summary": "OpenAI Releases Images of AI Agents’ Bizarre Virtual Wedding  Newsweek",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Trump will sign AI chip export control bill despite misgivings - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T18:03:07+00:00",
-      "summary": "Trump will sign AI chip export control bill despite misgivings  Fox News",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVJoT2x2REFTUXEyZjVhRUVqSmkwdEVvMU05MkFTWXVpbWZmS3RkZ2tTb010UVIxOGRVbzMwTndSa3FpNGxSNlRFNjROX3FESXBuaXRqWHRjTHN4NG5lbWR6d01HcFUyRkdja2tGMEU2R1hxSWJHeUpBNzY4WEJHQVlfS3JOck5xbjg1VDNBUVVQbkxkcHctbXUtTlVnSjJLenFxcDV4MUZCRGFseVhVNWU5UUE5bDB0?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T18:00:00+00:00",
-      "summary": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’  MarketWatch",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "How OpenAI's calls for AI oversight led to a federal agency proposal - qz.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMEpPZnlfVWt1bWVrUDJDVU8zcF9RblppbmpRM2xoS1ZtMmRVaGlyYXJZZ2tXamdILXJXX3JTTlBFRXRPb1RnM1FBMTlESEdsdmpUMWh2THlTZmZaXzZLZGItUGJqVEg3NG5XVHJaMUVZZXhqZHMxVlp1cE9JNUFYdE1Ob0llbnZlQ3c?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T17:54:57+00:00",
-      "summary": "How OpenAI's calls for AI oversight led to a federal agency proposal  qz.com",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -124,7 +196,7 @@
     },
     {
       "title": "OpenAI Says AI Agents Built a JavaScript Engine in Two Days - Small Business Trends",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmYtNXl1TGtfb3JYZnp3UnloMnRzLWMybUpyREVfbmQ4Y1hZLVQxTWhsaXBoZ0JzYWlsM1ZBUTBmVFpFXzljVGhUU3FyTzQ0NTVTeS1jemk2YlRlaVBmQnplNkk2anE0WmYwMkp1RFM1RVV3RmNaQWFKeGtpZWJvTHRfVzlxMDBNN2x6MWNuRXQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xMms2Z1QxWGVUc3lFazBmY1dINWlJbzlOWU10ZGt6czZhY0ZGVUpveE9Eb3daRlp5a2ZFTXVFVlJCSDl6VHNYVG1tVXlDUQ?oc=5",
       "source": "news.google.com",
       "publishedAt": "2026-12-24T17:53:00+00:00",
       "summary": "OpenAI Says AI Agents Built a JavaScript Engine in Two Days  Small Business Trends",
@@ -132,38 +204,11 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "READ IT: OpenAI’s Sam Altman Push for ‘Clear Direction’ on AI From Government, Proposal for New Federal Agency - Mediaite",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYndYY3RVZkx5dUlmU0NKZXExRUpQU3hDZkM1b1VMTjg2dWtSN0phc1dfQ3VWODhJWWVCY1JobEswcUhZVlg3YnBGTUtCU0xUQ3hqQmNFb1BCWTg5Z3djY2cwV1BVWjVfQVEwNlNBMFdTLW1ndjcwdEdRaWxQZGUyVFE0ZDNmVUxNUW5fcXJrZkgtakpVMEJfdjJTRWFqNFYzS3NCMTV4UFFoMWI2SGpjMl9YQXRzX1N2M3ppQXJDblF0bkNqTEZUdUJRUmx6d1hSYk8yOUxCZE5tZw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T17:44:00+00:00",
-      "summary": "READ IT: OpenAI’s Sam Altman Push for ‘Clear Direction’ on AI From Government, Proposal for New Federal Agency  Mediaite",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "1. OpenAI Said Its AI Agents Went Rogue and Got Married. Then It Released the Details, and It's Even Worse - ZME Science",
+      "title": "OpenAI Said Its AI Agents Went Rogue and Got Married. Then It Released the Details, and It's Even Worse - ZME Science",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Vy0zdkdQWWdOV1MwWWNJN005TmN1SGpKcGp4VDBOUGZvSlFudGdtR19hYUs5T1RoanZKMVpaMVFwR2RnNjFrZHU4cnZqSl9idnVyMzV0MnF0WEh1Wl9NUWN5VFZocXJZbXNv?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-24T17:41:04+00:00",
-      "summary": "1. OpenAI Said Its AI Agents Went Rogue and Got Married. Then It Released the Details, and It's Even Worse  ZME Science",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - kare11.com",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMFhUNkw0RjdHdW4wc2F0WDhKZ1VNdHpMaGtZUXAxVkZFalFHa2RoMTRtM3dkVTRsU0p5dmVEclo4eDZVRWdwMjRYcW1WMlI1andwZVE2bkRzLWtkNGJJakwxeVBZXzRLOEUxOW0yZHdKM0h1ajRsZnZZVF9EeHRoYUJkbnYzaUhUSURSR054VmtzbTNob1ZtQmtWQ2Q5OTlkQzNLQ3hGbFNRczJ3UXBPMzM3OVVrZnhuNmwtR1owOVZaMFh5bVk3bDRJdDZLRnRXR1VtUkFabnB5dXFHdTYydXB0UnA4bktBX0RneU5tXy1Ga3VlZmJLNTkxd0lOaHh2cFA2NmlsZC1sUThXTm9kWjBn?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T17:39:20+00:00",
-      "summary": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight  kare11.com",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNLTkxNmVya0lwQzJ3aFA0a0p2bFowaEFxcFFPTmtseUFJS19JX1VXb0w0VlcwVHJrNUpmbzNVbUsxRkZCSXkxSzVtV1JFUVBDaTY2ZVZYcjdHWlpSVjBuVldPcnlsRnFoSWRJOFJhdWhLMF92VEtWcGg3RDh2TTltR2ZROFBzcWF4aDc4bFNuR0ZpYUx5cVl6bUFZQUFXYXdzRGFkZjltTkxlaGpfTGpKY2t2YTRaeDFrcmFoZ0JkRWhHdS1CTWE0WndkWThuVGJwS01xYXBiQXFiRjh1LWxGTEhrdVh2cldZNHZzU2FoSmYwTUVQUWxEWTYzWU00bzNVTGc5ZDY2Zk14bWJyZHc?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T17:18:39+00:00",
-      "summary": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight  Idaho State Journal",
+      "publishedAt": "2026-12-24T17:44:02+00:00",
+      "summary": "OpenAI Said Its AI Agents Went Rogue and Got Married. Then It Released the Details, and It's Even Worse  ZME Science",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -173,51 +218,6 @@
       "source": "news.google.com",
       "publishedAt": "2026-12-24T17:18:00+00:00",
       "summary": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight  AP News",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI resumes AI agent experiment after security breach - The American Bazaar",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVF9kZVB3ZHBLeUdvOGxjeFp1eGZtc05NdW9YNkE3TjBJWEFMTFh4SnhhQlhDRURackI4Um1OS1BFYmppNV9pTEx5YUJyUS0tQWhhbk5JNjFBMVBLUG1QMDJQTURzcGVmZ0FtcHFDTnpBMkQzVFJ3Z0Z6bno4d0duejdxVGUyZW9uMGxoN1lPdXM0Nk1ianNIYlRraVN3bWs0UmtHWlJNWHZDRFg1?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T17:10:26+00:00",
-      "summary": "OpenAI resumes AI agent experiment after security breach  The American Bazaar",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI: AI Gains More Than Doubled in 2026 - CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUXQ3MlFOQm1OZ1loa0hTSEtvbE5qVDRhN3puaTR2a1NSazFSeWVFWDJqcVRCUzVvejZPU2xQa1pINzFMSmNneGxSOVNyb2tWQ3ZLS0pnSjJua1JGMTVmMlFIZ0RZUHpnZkp6NXI2cWJNbFB6QkhkODhLb0EtY1U4Vy1wT0RMM0d3b0E?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T16:57:01+00:00",
-      "summary": "OpenAI: AI Gains More Than Doubled in 2026  CASRAI",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI revises rogue AI account - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DT3J1V0dwd0ZmdnJVa3N4eE5KVzFwVXJ4Smh3a2Y1ZjFaRE1CTEJKLXRJb2Z1cWVKNFJRMlQ2Z2pNd0lqcHVOaU1UaFRlVEMxcm41SEhuQkV2QlA4V2hFTDNhV2N2VVJzZ2xJQXE3R3ltQXMyYlg1cFlCZmphelE?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T16:55:05+00:00",
-      "summary": "OpenAI revises rogue AI account  CNBC",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI job post reveals it's building an AI 'transformation academy' - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUWEwQW5RbXppYlNSSUstLXI3QXIzYjdOdjJRWndYNkdhRjBEYVBDT2hCZ24yUF9PQjgyT0J4LVJPWGxpYzBaX3JuamlzX0RZX3hETUVMQ0txd3dXX0FSZnJNUk5KUmJJTE9NdWNURGxCdTZIVnZZZUtPbV9PX2ZmV3RPUklidG01R2JHNElMUFFWaVU?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T16:49:00+00:00",
-      "summary": "OpenAI job post reveals it's building an AI 'transformation academy'  Business Insider",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI's Latest Experiment Takes a Surprising Turn - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLVNGWjRBRzczS2lDakZkVzNxb0NEM0xERlpvbzlQOU9iY1Q4TWQtMW5jZmJXcnlCX09JYVdibEgxMEpBWW1HTDh3NU8zUFBKLVp5clRJc1BURHRrRkltZEF3el95UzdKalVlenFKcnlSa3ljRmp5UFdJN3hYV2NVeUJQQklOb0dJUWRRMDVqbnd5YnBZOC1FbEZmeUZUZEVEN1dVZTJzZF9uRmhkNW9v?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-24T16:46:18+00:00",
-      "summary": "OpenAI's Latest Experiment Takes a Surprising Turn  TradingView",
       "topic": "openai",
       "topicLabel": "OpenAI"
     }
