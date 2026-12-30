@@ -1,10 +1,127 @@
 {
-  "generatedAt": "2026-12-29T19:03:46.687199+00:00",
+  "generatedAt": "2026-12-30T00:27:42.057521+00:00",
   "topics": [
     "openai",
     "openclaw"
   ],
   "items": [
+    {
+      "title": "OpenAI uses GPT-6.3 Astra in Codex to build soundscapes for three virtual worlds - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjclIyWVZKcXltaDlabVV1YnU0YlpyQWFLUEFTdE90WXloR3NsYW5RZHZDVHZQSTBNZG9PTktjQ0hnYzRGdjM5aHdPSDZwMU5JYk5ORDZsakdGSFNKNWJycE4taTdVanJvcndZd3hmNnhFa2xv?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-30T00:14:28+00:00",
+      "summary": "OpenAI uses GPT-6.3 Astra in Codex to build soundscapes for three virtual worlds  Crypto Briefing",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI's AI Agents Got Married and Created a Daughter - Dapper and groomed",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Sd0VHOUtWYzZUQ3BoZmp5dFdoUVg4ZVZQSHpybDVjMEZBSktMc1BmdjRkTW0yN21HbWhwMm92UHZRVG4wb0hOaXBKSmVhLWpaSXd4U1ZwTGk2di0xR0Y1MkE4bzBiRV9peXUtdmFJbFBfRktu?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T23:49:34+00:00",
+      "summary": "OpenAI's AI Agents Got Married and Created a Daughter  Dapper and groomed",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers - TechSpot",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdXdMc1pvZXNXMklGdlQ3Vi1mamRYWUVuaTlLY0VkaUpYMFNSN2R4WnF2czJPMXdZX0lEbVhxLXUtcG9sUHJZa0VmT3hWQnBqNkNtengxZzhxOGJfMENUcGFyeUM3N2NtZFp5NTBqcnA2SVFVNDE5NVc1WF9FQ3pjQnZNWmUxeExUVm1BY2tyQ1ZiLVlfelE?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T23:15:00+00:00",
+      "summary": "Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers  TechSpot",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Missed Fourth-Quarter Targets and Burned $13.5 Billion in a Quarter, FT Reports - immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeU1BTVBab3htNm1BOWVFOUJsMFhjcW90VjQzUjNaZjFTS0NBcnZKdVphTk11Sjd3V2dicVE2NnY4S05pNXA3SzZod2pTdmgxYzJFZGdMdFZRSHFGaFRWZTlHS2JhM3RsaFNpamw4TnYyWDJTY1R5NlZqTDJxclM2Y1pyMzBBWDhJVlNLNzBscVdKcXY4a0hrQXJiMjA?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T21:47:17+00:00",
+      "summary": "OpenAI Missed Fourth-Quarter Targets and Burned $13.5 Billion in a Quarter, FT Reports  immigration-analytics.com",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T21:31:26+00:00",
+      "summary": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety  The New York Times",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Anthropic and OpenAI Put Banks on the Encryption Clock - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGVLb2pvSldVSkpwN05sMnFqanVYR1pNbjZjTllGeGhRMUJiaVVteXRIdk5kSUNUVm15Z042a1UwVElTbUh4LVhDbGU0RXJ1T0lIeXNkY0dpV25YLUZHNXRaMHlwOUxIdWdVb0hZZUItT2Utb2NwenYwNXo4N3ppdGdpdmRpc0hDeENnZWx2OG1OSmNmRVNuM3o2UmIzSXRQWXdTb3VwVTl0aGFhdVVfNnFR?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T21:17:35+00:00",
+      "summary": "Anthropic and OpenAI Put Banks on the Encryption Clock  PYMNTS.com",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI's Warrant on AMD Stock Is Worth $77 Billion. What Does AMD Get? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY3JIWm0yVVBjREYyVU4wWVVLaXB0a2tXdmpaOVFOSWprS0JFUW00eHMyT3J0bXctN2pfYXB0Wm5nRF9tdEFwZGlhQTNNVlZLLVVfbjBzX2JVRDYxWVQwMUtQRWx4a2lsaGxmS3A5S1BnbVYxT1lXc1dUOGtibXJqVjhaVXJpTFlKQXc1TldiVkVPR0FuTGF6cGM1Yl9NQURjcnFneWtDWmRsX3E4aFA1bXlwQm1Zck9zY1dOUVgxRk9YVVA1Z3c?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T20:55:33+00:00",
+      "summary": "OpenAI's Warrant on AMD Stock Is Worth $77 Billion. What Does AMD Get?  TradingView",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Oracle Stock: OpenAI's Reported Miss Puts a $638 Billion Backlog in Focus - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNai1qLUhVRElQVU4xakFRUkt6RDkzdEdZUk84Umc3dGJNX3ExUE94Y2ZMTWh5NlUwd3NrbUsxc0hZeFZxMk4yR0YzaWRib3pHYkxla2dDTEZ5azRuamhpSWotcG5XWUhVTm5pYlZkQ2pzeHBMaW9EeEVlU3BFWDB1ZDk3QllpWFdjNHdxa1hWNHp4VE1FSGlBbEpaclpJekpwRk1zV052UkJnQlU3XzRkOGozMGFlQzRiUDg5Z05hOVlfS3FuTnE5OXdrZw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T20:49:52+00:00",
+      "summary": "Oracle Stock: OpenAI's Reported Miss Puts a $638 Billion Backlog in Focus  TradingView",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing - The Information",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnhqUVZDZzd6UzNFbmRMdjlsRUg5TnV6dXBpdUdFN1lsUmoxU3ZoUnpwUjkyVjV1R01ma0NKZHpua2lXZGRtcVZsVlhZeUJfQUN6UGctSzdQeVdXbk5UUm8wcDZfQnlwaXhWODRlVXhIWVVuWXc3QjhNSFprbENUeWQ5SHphbnU2c1hUYWxWbXNQc0E?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T20:02:00+00:00",
+      "summary": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing  The Information",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlFzV21fNVJTOU9waS0yNTVmLVlKX2dvTFVBeElYVGlxZWU4eVFGRHBfdTctdmxUWnduTEZuVWUtWlBMYUtKaVctNUNwRzgtUm51ZU0yRFE4STUyeDBIdmhCZWJKMlZUT0ltaENEa1Z1eGRXUjdrUWFERURJVDA0R3k2elRpVnNoWk9IZDU1VXZ6QQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T19:59:16+00:00",
+      "summary": "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw  AI Weekly",
+      "topic": "openclaw",
+      "topicLabel": "OpenClaw"
+    },
+    {
+      "title": "Google Loses Chatbot Crown to OpenAI, but Gemini Costs Half - Alphabet (NASDAQ:GOOGL) - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYl8ta0xMeXBZRDZQVVFvOG03WHk5cWJLNExtS2p6MGh1MG9WOFJXZWJpU19lejR6OGJaamhpd3lJem92bm1PeWFsTlZrdGctRVlWb2hXU3BCQWhOc2VNLUpTQlpqb3BmbXNMVGdsSl9GUVNiaTcxcXNNY1JNZTRqalRxRGtSUXFEWU82YjhkN0NoQTJzQnBRNGk4SWxhallmX0g4Zw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T19:30:07+00:00",
+      "summary": "Google Loses Chatbot Crown to OpenAI, but Gemini Costs Half - Alphabet (NASDAQ:GOOGL)  Benzinga",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T19:03:48+00:00",
+      "summary": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.  Yahoo Finance",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObFZ1Rk9oY0tRU1dOcGR0X096N3lndDNaSWR4V3dManplV25QZXV4ZEh0VW1VdUFTd2RLbGVTc3hkcF9JVmpMVEExMFRodVotRXFFS0NVekxkZER0eGYyZXN4QmRidHhTcTZiQ29aTkl5cGdwTkY0ZkhCemR0RkVJVlNPRzZNYzU3VXRrbHBoM2dnbDI5ZC0zNUd2cEpXMDQ0SHZYSWtmZklUV3RQN3Y2djhldmJMdWcwVUR2RmU3NXVCRTI4OHhYRW5n?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-29T18:44:46+00:00",
+      "summary": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts  Yahoo Finance",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
     {
       "title": "How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise - IndieWire",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMDF6aV9TZE5yZnZlbGFBVWlubGhGX1lpMURPQXhHQzNyenBjSDl6T1U3NTVMaWtWWXZfLU9NSTI5aWxBZVNOR3dfNWtodU9NQnotRmpadHMtMk5tUG54RmlFWlFWc29WZFd4N1oyYlhJYkZ1QU5FaUI5dDZ5TmNZT2pPa1VNY0dHaFBYR1phOXkxazN2S2ZzWXNKb09UcWVJUkZ5SjllNmVXM2c?oc=5",
@@ -42,29 +159,11 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "Court Filings Detail OpenAI, Anthropic Safety Claims - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmtuSFdoMHk5TlNDQ2FlUXJVSTMwamhjTUhjblRPRWZjaWpXXzFHdmtTc3J1Z3llSWFxMVRSTWpIYmdZQ2gydGZITFZoQnhWWTdWcU1TTlFUSXltTEM0NGJhZ0J2MWhnWEJtbVhZV3F6bkdtRzdnM3hQdzRhZXB2V05WdGViYmNlZDdZR1R3?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T18:09:04+00:00",
-      "summary": "Court Filings Detail OpenAI, Anthropic Safety Claims  The Defiant",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
       "title": "Oracle Is Down 40% This Year as OpenAI Worries Weigh on AI Infrastructure Stocks. What Will It Take to Get ORCL Stock Back to $150? - 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ1M5Zk9pTmtlR0RTYUlQNFZidTVIZGwxREZqam5IUXpzRUwydDN4X1V2dWlVZjBFWUlqLUl3cmVuMmluQlFNc2VhZTJzcEN3SFpkOWlRRzNENGNKa2dQSjNfY2djM0J3R0R1eWFFanJlckRIZVIwcjBLNG94RDNjbU9teVVTNWlJZzhXYlEtWjdHRFRWQkU0blhZS0ZRck9ia3owVUZraWctYnZhRkRFTWk2Z0trN1pMNExGSTlvMEVBVlhIWExsaWFOVGlocmVha0F4LXhsLXBkbjEzUlVCWFhua0JjYlFBbnJMTUxLdzRrSXJRVTc0dmxNdmpGdmE1?oc=5",
       "source": "news.google.com",
       "publishedAt": "2026-12-29T17:55:00+00:00",
       "summary": "Oracle Is Down 40% This Year as OpenAI Worries Weigh on AI Infrastructure Stocks. What Will It Take to Get ORCL Stock Back to $150?  24/7 Wall St.",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Researcher Allegedly Told He Would Not Be Promoted After Flagging AI Safety Concerns - International Business Times UK",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa0ZqOWhZMy15SmdsQWo4TXQ4NnJtX2hoOTJCSFVadEtGVTZKQVhRMExaWmNmUEIyMTk2ZHF1Nlk4TkVrcTVMbXNzOW5GUmVHeFFhSlpwZ0xxZlhIN0tSTWtWZGVraS1PQzFQSDVOVF8xZHFtNVlpNVNoOTh0VExkOC1mSGVObmc?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T17:30:54+00:00",
-      "summary": "OpenAI Researcher Allegedly Told He Would Not Be Promoted After Flagging AI Safety Concerns  International Business Times UK",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -83,15 +182,6 @@
       "source": "news.google.com",
       "publishedAt": "2026-12-29T16:27:38+00:00",
       "summary": "OpenAI Is Reportedly Missing Its Targets, and CoreWeave Stock Shrugged It Off  Yahoo Finance",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T16:27:25+00:00",
-      "summary": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety  The New York Times",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -128,96 +218,6 @@
       "source": "news.google.com",
       "publishedAt": "2026-12-29T15:00:00+00:00",
       "summary": "Anthropic’s Loss Could Be OpenAI’s Win  The Information",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Monster of 2026: OpenAI - Mother Jones",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BTC1jMnFpVnlfaVBsZEVERGcyeUJHQzZRbGhGOGFvWnFuQ3BaSzBJOVRXUzZDZ0p2LTdoLXlCWnpWZmg0LUN0OXJlM2l3QjZXeEVPYzhoQWlIUDhzMGU4NUdhMW5NamQ4YTd0S1dMbldIbzJRNzE0?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T14:32:48+00:00",
-      "summary": "Monster of 2026: OpenAI  Mother Jones",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums - Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPQlk3LUxLWlFLSHhBNXRFZHNGWG5aT0RMUDg2eXVCMGt0YzFFOHg1ZU1Wc25FUHZadWY3ZUdhWGt3UFcyZ2hpWjU1eWJxQnhxVWRrV3hfaTdVRzZ3T3VKdnF0ZzRFZ3E5ckM0ZEhWeHNjODJuSWh6S25BaVMxcFdTRFgtUHJLTGZKODUtYVp5a3dycXU3LXZKWjFnbzFETWJuTU45YWc5WldHWUtOeUJUUXJoY2xoLXpQQ2RZRDJvRzRVRUxwNXQ3RnRWZWwybXdVMTdfSFRCNU1HRTFjdHFjWkJEMklheHBuTUJITjNCZVk1S2hqNVRCYTlxdEMybmFXQWxsa2JuVzhQTmEtNHFNVWk0clFJbkZMbkl6UW40NmpOQXk4NXJOOW8zbXFQN25mY0hpbVluMkJicUljR09fOVd2RnZmVUFuU3hSa2ZWV2JGR3BTbTFoTTVSVHA3dHFpR2d4ZXFRNlExVU0?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T14:15:49+00:00",
-      "summary": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums…",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "How OpenAI founder Sam Altman is spending millions ‘prepping for doomsday’ - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejN5QUUwUWdIYnBzYlBJVUo2OHpZZnFtZGhpVUtyc2xaejZ2dkoxVTZxX19jcE1fdWI2WEdvdDNoYmZhZkJJbGFMR1MyRjJCNkZmRHhuUDdxNEpGb003SGo2R2MzamNZQ0d1cVh2d0hhaS1oU0otQ2JCRXRQNHNnR3Bfb0FWRWtRVEVuTVptQWZQbzZDYzZ0bFJTQXdwbGRoeHJhc3Z2UFk?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T14:12:00+00:00",
-      "summary": "How OpenAI founder Sam Altman is spending millions ‘prepping for doomsday’  The Independent",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Singapore's AcroMeta signs Azure OpenAI customer deal - TNGlobal",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS0ZwR1R6UzNVOFhidmZTOTR5dFc2SnlBZlVVdjd0cVZmR0Q5aWJUMjRqazZHVEd4NTdzY3pYZDVaR3huV2pTZ3ppRGlmUFdMcHJYRUJ5QzZHcnZHUGJaeERWWjFmOGJRLUh0eDVLSk5OQjFkdGxZTnZ6RGhYQlgxakVhVQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T14:09:19+00:00",
-      "summary": "Singapore's AcroMeta signs Azure OpenAI customer deal  TNGlobal",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Could Own $77 Billion of AMD for Almost Nothing - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1BKYVRTQlhLSkg4ZEZaTHc2WVJ2YTlnYnQ3UjZOVUpnYVg0VGJlMmcxN3dIbXgxS0JZZDR6MzgzcVdvcEZHeHBwcVVtV3V0T0VNSXMtZHRxYmJnUktGOGs3emZ6ZlVQdUotdDRwVTF2clFLeU42VE5qNFBmMm5CeE01SURzNjRoTGp4Q1liM0hhNENzRnJOZmRfaGtyQQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T13:52:00+00:00",
-      "summary": "OpenAI Could Own $77 Billion of AMD for Almost Nothing  24/7 Wall St.",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "'Reel' Sam Altman invites OpenAI employees to a screening of 'Artificial'; Andrew Garfield, who plays the - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNaF9mdzNlSmNFTHFycTNpblJ2UVUxSms2S2RNeWJLQ2JQRl9hc2tldVJNWFZURDVRUllNRTIxY1NRbmJiNXgzTUYyaVBVdy1sT0Iya05MUkV3RjJqQWVXMlhTM2xOMFo1SHdDVDkwUENJRXZzZ1dFNHFwVVBvbzlnaDdaUUItZVpjdkxxZVhNUnRkWW4wUVU4Wk9sYWVla3h6VUd6alZzT2F0WHlrX2kxNmlwalEwcmc0WGxKZk1ZMm5mZEx5QVVMOFN5MURoU0Ffckt3MXZCUUFlbUtPX09remhqeEpUbkpkQXAzRkZSY3BucEc4TE5KTUZHd0xfM2g4SFB0eWs1RTNpZGVrMF9nNDlMZVd4M21UVmpOTWx6UzFTakZKMnR5bDZkRGNGUUVRTUpwZVlUV01Lajlhd3MzWjFmZTdEVUpkQ05LdEZyRF9KOXNZdXJ3ZNIB3gJBVV95cUxOTzd4dVhMX01nQTAxMXF2SVhvcEczaDRvbEJNTl9Ub1l6R1A2TnJ1aXJwZE83SFVUT3FEM2JUbkNVOTdDQldFQ0pGX2RvSFd3elVyX3kzaXNjdVBjbWdYSGRPb2JBWEZMNDM0M3RYdkhfeFVYY1FkUkpWZlpDaU1oUEp0cUFkZ085ZnlaZW1oYjBRR3hhNGQ5bDdiWDl0dmR5WjNZd3QtbjE3NDJSNWpaS2p5RlpHQkVhbW1fbVFnb3pDMzFNanZ2N1d1RzRLQUhxMDJDMTdLSmVnMDdXWmpOVmN0ZGdsRlBPTXZvSTZPcVMteWkwQXNHc1BndG5LZVk2VzVXRHhucnlfT2IwRHJUQXdtaFd4QTFSbXJLNklaWnpwbU9sZUpZWUM1a3RRNlgyYjBsX2xWTHRVU1BGZ21SbWRRSmR1aW1rOGdJOHZEXy1pallYT0szNkFTYUVadw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T13:37:00+00:00",
-      "summary": "'Reel' Sam Altman invites OpenAI employees to a screening of 'Artificial'; Andrew Garfield, who plays the  The Times of India",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Instagram chief Adam Mosseri admits he misjudged OpenAI’s listing and the AI race - Arageek",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFhOWk1PVlozNlQzYlpyYklXd0JJSWx5TS0xWWd0MjdIWTNfLTd6UW1GUHptWXZMZ19PblFmeDBWYWFCbVVZbXFLV002cTAybFpnTEcwTWtTcDh0MjhjMy16MFRDaTN3YWxIR2VtS1BrUHU0U05FMThfb0dEVFFLdGUxM1hjcGJ3bmU1TDlKU3FpaXpTZmg5NnItQTdadk9FSEhGOW1FMlJFdlk?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T13:07:23+00:00",
-      "summary": "Instagram chief Adam Mosseri admits he misjudged OpenAI’s listing and the AI race  Arageek",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "AI Safety Standards: What Insiders Told a Court - Technology Org",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVpoM25iRG1VZTRpQUJQNG9PVzZ4UHZoTF9vdDZPWG5vTE5PcUJBX0NOaXlqZFV5V3ZuSk1VVmJ3a1AxclMxQjVjcVAxcmtVR3R5MjNHNmVMd2gtVW9BMEZGY3NJSDMtcnB6UE9abE9hZXFYTnFMUFUwODJXczRyOURESUtsRFJBdHZycVpJb2V2TVMtVVRlVlRTOXRRZ0pMYXZ3bjJLRkZ5UTBpeXFv?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T13:03:00+00:00",
-      "summary": "AI Safety Standards: What Insiders Told a Court  Technology Org",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Adds iPhone App Previews To Codex Cloud - Arise News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HMlRyaXRkRU9xdml2Q1BkX3hTTlFocEwzVzJYeExnN2NxOV9BWkxHX1R2a3F2WVdYaXJxZnQ4MXhWdkZTSF9pUDZLNFhfTzZEcE1lQWdNRmtpY3dkeGxqenV0RmZQeWp2bmFJM0ZFR0d4OVZ3dHh3?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T12:50:14+00:00",
-      "summary": "OpenAI Adds iPhone App Previews To Codex Cloud  Arise News",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVhPTHphWTE4Sm5PSEF3UmZTeTJxdTJlUGdqMXJXZ1JNcGp4TWpCV2VadW9NUlhTMUZUVzJSQkJ5eGhVMjZkVDBnNmpsaW5xTlVGOU9wd3B0T3J1by15Yy1QSlZzTDhWc1NXTlh5dTdialFmQ3pZYWRJZDFrX1BDb1hCZjZiMjIyLTJBb1d2eF8tc0dvT1JTMmRHWHhHcWlpRWpkaUtUUDJJYml1N2ljMUFxZE1iaFZGenoxTzFB?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-29T12:30:00+00:00",
-      "summary": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street  MarketWatch",
       "topic": "openai",
       "topicLabel": "OpenAI"
     }
