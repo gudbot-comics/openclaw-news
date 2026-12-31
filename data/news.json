@@ -1,25 +1,205 @@
 {
-  "generatedAt": "2026-12-31T08:35:43.623918+00:00",
+  "generatedAt": "2026-12-31T16:43:08.345339+00:00",
   "topics": [
     "openai",
     "openclaw"
   ],
   "items": [
     {
+      "title": "Andrew Garfield Reveals What He'd Ask Sam Altman Under Truth Serum - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNWM4bml3RzhtZC10R1BhdkM5UTlNbVJHM0VudDd6Unc1ZzIzSHQwVGxlc3FlMHFCUUZaT21Ddk43SkZtVlRVV2d1SG9pYTZTVV9tQ0t2THE2YU9EYktLWncyQUxMZ3FMWF9GWTFKdjlhQWEtLUdzbTNYYjhSNmstN0o2bUJobnZ0YmtlQjlVVQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T16:25:00+00:00",
+      "summary": "Andrew Garfield Reveals What He'd Ask Sam Altman Under Truth Serum  Business Insider",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Oracle to Borrow approximately $15.7 Billion from Broadcom to Buy OpenAI's Custom Chips - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZemxtYVNzRWg1Z1ZqS2I4ZGQtbGJMOUNZU2NBVHJ0a1cwZXRQWUs2c0NKc2UzejZPMGgzdld6T01hOUM5MUFicDlXbnh6NlZVSmZHeWRsbFZwaEVpLUVzVDlhVjhCQUNPeFJXWm9qYzI3ZWJXcUE?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T16:25:00+00:00",
+      "summary": "Oracle to Borrow approximately $15.7 Billion from Broadcom to Buy OpenAI's Custom Chips  BigGo Finance",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0hnck5hbE9EQnBwUjdTVzc4YlRqTzZQX2xmS014UFdkcUg0LW1QOFlvOEVhZnN5SmhPN1EtcDFfQ3FUdEpFTEVJdnRGVmliakthV3BRbjVqUm93RUM1d1U2RUlic3MyREt0Z1JkNGJJQXZYbGdoZ05RV0w0c0EtbHNpcTFDRkFtdjVybGF2Z2pNLW9HRDRYNkRCNllrVTg?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T16:12:30+00:00",
+      "summary": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts  Yahoo Finance",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Making OpenClaw CI faster and 95% cheaper - Laravel News",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNDQyMDNsdXJIVmw1blNnUFVSX1lRZkF0U2o3cHhialk5ZjVrZU8yTk1fc0RtVUZQLU1GaDVhbHphdXZxd1FvWHpWWUk0Z3RTcHV6WXNfQm1wSlhfZDN2Q2o3a2VXd3ZadDZqak5EM0o1RTRXZW9iblZ3YkJJU2dzZ0ctZUJsQk5ZVE9zZDFoTDNkNmRhM29aZ1BQNlhQd2Q0bHlWWlZnam5rMW1WSVpQUnJPSktnQng3VGFxS0VKa2ZJUEVXVkZ0SVdvdFVUT3VqMlE?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T15:09:06+00:00",
+      "summary": "Making OpenClaw CI faster and 95% cheaper  Laravel News",
+      "topic": "openclaw",
+      "topicLabel": "OpenClaw"
+    },
+    {
+      "title": "OpenAI’s expected IPO could bring California tax windfall: report - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON0t3TW54R3hxTXpmSjlYQjFqYWpnRy1HOU80bzBXTnJfbWRIbEd6QWdZbUNlekdOY0t1V3V3dnViUjVBRDFuX1RSc1pnSXRYYkY2anRaZmpyTF9hMEdzRHFKV05aSXUyZ1RNQVdtcHQxUFc4RS1kSms1YWlBS1dSX254SHFkWTMwNWFFQlludU9iLUhkLWc?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T14:48:17+00:00",
+      "summary": "OpenAI’s expected IPO could bring California tax windfall: report  Crypto Briefing",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "From OpenClaw to Muse, 2026 Was the Year of the AI Agent - CNET",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2xOdlNoN1lFaUFmRzREV3dUMkxCRVQxUU5FdDY5NENseVRFZGE4Vkg4YmlKVzUxaUlHWWhkeEtBUkJ0cmExWlZCaG9ySU8tWHBCSk9yaFFTS25BSXNnUWtnRFRiRnF4UldGbG1TT3liLWpSUVI3bWdSWGFkaTBoQ1c3Nmo2TTY5cW9pOWU4UUt3YVJablpfLTN4b1ZzMFRiRUJSZV9nZw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T14:45:16+00:00",
+      "summary": "From OpenClaw to Muse, 2026 Was the Year of the AI Agent  CNET",
+      "topic": "openclaw",
+      "topicLabel": "OpenClaw"
+    },
+    {
+      "title": "OpenAI Skydive on Windows: ChatGPT Desktop Agent Access, Capabilities and Risks - Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekwtY3Y2NEVKM1EwWkVzOTB2VjlLQ2R1U3RBMFl1azZZRTEyalFrMEN0cXhlelhWY00yWlBzMmQ3TnZQemRvWGdTN0dZNmxHaEFxNF8ydFF6TkhJN0g2Z2JTSWQ3blhlOGhnZ3JWSF9DcVltZXB2UUo3SXJzUVQ2MU1iNks3cVBONjlIa3Y2aEJXMkhUMHNzLWtIMzFnN1RlYUl4TG80OWRoTjgzbDdDS2NhNkgyQQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T14:44:03+00:00",
+      "summary": "OpenAI Skydive on Windows: ChatGPT Desktop Agent Access, Capabilities and Risks  Windows Forum",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI's $7B staff sale tops 2026 secondaries as IPOs stay scarce - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR1lwSEZmcTJtM196Z2RjWFhpLS12RHM5dUNRZURRV2ZsTF92ZGpLRzg5c0xTRnhEMlJjcUM3OGlpeG1KS3NJTDZKbmFET1FJcVBfOGRkdkp5TDlMRldMVU1ycWRYdW8xTEZkR3BQWlZEY3ZSRTNkSm1IY0VCT1VDNHpRdEdQUi00c0dmUEtVcWluVVZXYVVJLVNwV21DdTg?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T14:36:30+00:00",
+      "summary": "OpenAI's $7B staff sale tops 2026 secondaries as IPOs stay scarce  Dealroom",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Skydive and the Freefall of the Desktop: Could OpenAI Render Windows and Office Obsolete? - TechSpective",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUVBkRk43bzZlZFdCQTB5eEFkb0NlNVFIVWhmVGJHeEFoNU83QUNJTzNXaktRSGV5bW1wV2RaZ1JZckFDWFh0c3FiQWR6a01LU29faEdQN3hTcklpUmxUQ0NTUGpFNTI5ZHJjWHhiRHQ2Yzh0RmU2Uk1DcnZTcEtad2dadVp2YWRsMHVzYXFKblNITGozVWZKUHgzUE1ncldab1NKMVpvYVlmRUFSc2V6UVgtMlZyWVV3UTByM0llc3Ntdw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T14:23:38+00:00",
+      "summary": "Skydive and the Freefall of the Desktop: Could OpenAI Render Windows and Office Obsolete?  TechSpective",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Not Good: OpenAI’s Lenders Turn Tougher and Project Jupiter’s Pipeline Slips. That’s a Double Hit for Oracle - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHZfSjliaVBkUWdMZDMyMXlocXB6ZFRTLUFLMjRidDNMaUtZZEtKSm54R2RJbkdrSHZ6QmQwSDZScXBNZFNBaWd0aGhvTzZvSW16SWZCckpZQmpBZ0NOejNkYVc5NU5GRld4anJjTlBXQTZGb2hFdElsbmhuX05HaVVsV3BoREdKQXlmTE1aZV9nc1VOcVlWTg?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T14:20:49+00:00",
+      "summary": "Not Good: OpenAI’s Lenders Turn Tougher and Project Jupiter’s Pipeline Slips. That’s a Double Hit for Oracle  Yahoo Finance",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
       "title": "OpenAI’s AI Gadget Slips to 2027, 0 Specs Confirmed - shattered.io",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLU9TOVE0T1o5TlJWbVdqRjM3NlFrY2l6Z3pxTkRRQUJSSnpMRms5eFJ0b1ZabE5yZzJpT2FGOGJ3b21kM2tEN3JvWUVsV3ByYjUxUW1xcGlhYWZmV3FvWnl3Qkc2U0dBOG5rUnJDOTZDZnF6LUdPZXdPWlc1ZVlZLXlaR3lSUnhvSXpsNDdyS3lpMklkMFR6OTJLWQ?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-31T08:04:50+00:00",
+      "publishedAt": "2026-12-31T13:35:44+00:00",
       "summary": "OpenAI’s AI Gadget Slips to 2027, 0 Specs Confirmed  shattered.io",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
     {
-      "title": "David Sacks says OpenAI IPO postponed to 2027 amid fundraising challenges - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzNKR0ZqTGNFMG5mbFNRakRZcjZ6TU43MG1zcHZNdnlJMnRNTE1ta0FDaWM4Znd2YkdPZGxlQ1V1c1dpZjk5Y2FaMmNWSnRkV3RSNFFaX0REZVpxejZFd0loMWd4Mmh3eHNHd3JHaG40QUVWalVMVUd6MWJNQWZ3ZDhtSGdNYkE1ekVfdlQ4SHZZel9YMDVBaGMtR2w5enRpMmtj?oc=5",
+      "title": "Anthropic reportedly earns $7B more than OpenAI in Q3 through enterprise deals - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONW83Zkp1ZF9PdXBKczBPNWVmSHY3WFh1Y2w5dXJkTjdNY21PM2JoUkF5TjFRRWlzNFRhQUxvUjhOMnExZWZIVEcwRkxQakZfVmtadEl4dFNqaXJlaHY4LVRsYS04Z2RuLXNZNDY4VmdXN2hxdDA4MnlrMXlRQ2pJamtrYklUaVZnZmptUHpEWWo2SGlsMkZvbEtnR3IxZ1hDUzJIUG5oRGU?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-31T08:00:38+00:00",
-      "summary": "David Sacks says OpenAI IPO postponed to 2027 amid fundraising challenges  Crypto Briefing",
+      "publishedAt": "2026-12-31T13:24:27+00:00",
+      "summary": "Anthropic reportedly earns $7B more than OpenAI in Q3 through enterprise deals  Crypto Briefing",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "‘OpenAI Acquired Users, Anthropic Acquired Budgets,’ Says Chamath Palihapitiya - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbi0zVmg2cTRrdkp3ejhYU3luOVltUGx6WkgtUkFlQ2pzMFM4MURxa00zQlZpbmt6ZFhaUUVUai1RMmxMdmE5TkNDXy1yZ1JjazNMWnkxc2VUV1FyZ0hzY25hd3V2VHdpWTRzYmFjRk55aFl6OFVIQW8wMUdSNWwtdzRkZl9QMnhZOW5FOTlnQUgwcWNDc3BCV3cydDkzWkpjQl9FdWtONA?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T13:18:31+00:00",
+      "summary": "‘OpenAI Acquired Users, Anthropic Acquired Budgets,’ Says Chamath Palihapitiya  Benzinga",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Oracle to Borrow Up to $16B for OpenAI Jalapeño Chips - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjB4X1lEM3dQMzFzalo0a01nVkJJOVhJZkJqLUkyWUdoaEFvNVlXNjFRY09PRXFrV0FPNGI5bnBZUENDSDd6NEtDNjgxLUZEYlcwMlhzd1VWTURJbER3UU9WSWpvSmNsaU52ekFLZ3dLTWtkaHZlWGw5NGhwUDk4UQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T13:07:43+00:00",
+      "summary": "Oracle to Borrow Up to $16B for OpenAI Jalapeño Chips  shattered.io",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Broadcom Stock Near $390: The $15.7 Billion Loan Reportedly Tied to OpenAI Chips - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVcxNm1QS3JNa2JETzlVNmNBelc3UEp4RE5tMm1EancxQktQekJPdWFUTExZTkFZX09CTzdZTUJEZlFrZG5XVjJvaWtsY0E2NDA1Q1IzeDB2OE5IM0xFdjFuNm1WdHF6X0FEUDV3VUZiblRtM041dkxGS09PdVNoVERsSURycUY5T1Y4Ukw0ZlJzQmpRckstUVlia3NmTGs1R2xJWm93?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T12:51:28+00:00",
+      "summary": "Broadcom Stock Near $390: The $15.7 Billion Loan Reportedly Tied to OpenAI Chips  FinanceFeeds",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads - Search Engine Roundtable",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUxGYmVrbDFFZGlYZm9wNl9ZemFoS05rdUFucjFBQ1RsbndqWjJuX21zTld6NXIxdEctdGV4SXliRmx1VHYwdkFLODhXR0pWWVd0eWR5VGZ5TWI1a1llOEw2VENWa2hfMVhIZ3JoQzV3SU1YLVRrLUFtbTllcENXa01xNzNjMEdOaFVV?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T12:41:00+00:00",
+      "summary": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads  Search Engine Roundtable",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI's ChatGPT Listing Google's AI Referrer URLs - Search Engine Roundtable",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85S2lfX0J6S01uSHVHT0JBendaa2ZPN01XS2ZNcGdRQTZwLVc0d0hDZmVzQjYtbHJJM3V0VFZSXzBpamc5R1dxRkZWR205ZGh6bHZjbXAtUy0yNHBUU0JSaEVfSV9lUnZYSXdfSmtR?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T12:35:00+00:00",
+      "summary": "OpenAI's ChatGPT Listing Google's AI Referrer URLs  Search Engine Roundtable",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "ChatGPT's Edit button goes missing for some users after OpenAI merges Chat and Work modes - Arageek",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUTVTcEdBZ2FRTXRuTUthZ0hzQVEyNlk5V3VJQVVjb0VDd1JhUkJhZ09IMkJSRW1XaDRvRHFBNjJCTzA5cDJqUzE1dVZ5ZFAyeTdlemVaQVB5OUc2X05TU1hzNUx2U2E2cE9CQUZSbFFwTVFZMkY2UGFEZUEzNUozbzJlOTdGSjVwZXRTVnJmZFJSNnBFUGlNellZNnJiMk9xbTljV3RPQUYxT1p2LVhhWkFUVnF0UQ?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T12:33:22+00:00",
+      "summary": "ChatGPT's Edit button goes missing for some users after OpenAI merges Chat and Work modes  Arageek",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "Apple and OpenAI line up AI gadgets for 2027, from smart glasses to a screenless speaker - Arageek",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFpXZkVtYkpYUEU4cWFWUGxhYXVzSnBMRlpZSWU4bVplNEJ3anJKQnVuRmpabUhtdi1EUFRhMUdzNUJ2LVF2bWpWUVhNS3dUQW04RnNRSTdsV20zSzIzSHMxQ1lLVUswRXZseldEOHZjZlRQREpmVUVXeU1OcThJenNQb0ttOF92aV9TWHlkamY4eU40NnpyR3BBOVltU3d5MW1jd2RvLXJCa3VEdXk0TGdmNUw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T12:33:22+00:00",
+      "summary": "Apple and OpenAI line up AI gadgets for 2027, from smart glasses to a screenless speaker  Arageek",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T11:32:34+00:00",
+      "summary": "OpenAI releases AI agent wedding photos and investigation findings  Mashable",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNi1FaXpnalJuTU1jdTBRejVlMFNHZVNoSjB2SG1aellaNFpDamFWMFQ2NkJ4ckN4MHU5Nk1JM3phQk1ZbmZFbVRJVzdOMHVBaUkyLTljZUV2UDd5eHRMcjJRVTlvUVBxcEM5bEd2Z0M5ZjN3MXcwWWQxemt1Z0k0d2l1c3FNMi1aTVBpSkUyVXlKdjRCT0txNFpBNi1UdXJjT1lsX0l0UEZnakNWMDMwS2FSU0NzbVpDOGJldWZyQmpjZjNs?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T11:00:00+00:00",
+      "summary": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more  Yahoo Finance",
+      "topic": "openai",
+      "topicLabel": "OpenAI"
+    },
+    {
+      "title": "OpenAI's Jony Ive Donut, Apple Smart Glasses Target 2027 - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSTVxYXBpa0NnbXlBSnhfNjFyVk5mSWFKSndwaHdrOUdFUmRnMExjNzAwR2ZQc0lubkhuQ21LZFNUc0RXTi04SkpiRnFUWk45TUJ6bGhOWUtfNzFuOFZ6cEhpdlNoamhCRmVudlU5Q3NJektVWF9pZ0ZYaTFOYV9Rdm9zc2JwZlJy?oc=5",
+      "source": "news.google.com",
+      "publishedAt": "2026-12-31T09:33:58+00:00",
+      "summary": "OpenAI's Jony Ive Donut, Apple Smart Glasses Target 2027  AI Weekly",
       "topic": "openai",
       "topicLabel": "OpenAI"
     },
@@ -33,191 +213,11 @@
       "topicLabel": "OpenAI"
     },
     {
-      "title": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMjN1WjZJbkxpUmcwRWtKa3gyOG9FWURCUUJ4cTFveVQ3NkxpWHgzZnlFWXFtdWxKZ3JMa1pjMzlfbEtyWmx0N3lTWWJkaUo4SGhTSGVOSUUyVGw4NEx1ZkZtVFpuS3R6NUs1TllPZ09RenVnUm95dTg5akRoNGtyTzJNakpwbVd3VVpLdW8ycmk3M1I3U21PS3hR?oc=5",
+      "title": "Intel courts a CPU start-up as Broadcom finances Oracle's OpenAI chip purchases - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdTRwc1dVUVRwb1h5a0lOSVpaT1lxVThvTm5vRVpXSFlRRlhJbG1FYS1XbTEtNGJtTEo0aEpweTBoYVRXRnhaMkJ4MUF3c183cjdOYXZSNXNaYnF4N0VBdU0zWW1TRlVxajh0LW12WHptTWJ5VUtNUWtkamdIWGkzUGdGZXo3d1pDRXdWTHRxQS1SaG5DTk1yYjBMdTFTeGR5ZmE2ZTdoWkhFalgyVGRZa2Vfdw?oc=5",
       "source": "news.google.com",
-      "publishedAt": "2026-12-31T06:53:00+00:00",
-      "summary": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch  Yahoo Tech",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Newsmakers, 2026: Anthropic leapfrogged OpenAI, then faced the public markets - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX1RWSmw3ZHlQc0FWWllGbkFJMVhzZEV1Y2lob2FoeUxvVnZxQXhyLWp0U0tic1pjUlBRUVpkTEVNbHYzNFp5YnhsNnFtd3lDb2FraHp5OXp5UzUyMi1tNDBnVjBzSlVrUmN4MWpWcFZwMmVSRUhhSnB5bV9PVkNLdUhySzFKZk1YenFPaUFrSS1DU1ZsRXIwYnRGSXdycWMyVHloWTFEQzZaMmlkWjA5a1lHUVNDLUY5UVFLR3N0UERkMDBKWXBzNHpvUHJqSWw5WW8wcDFsMjVJd2Q2OVo3dkRpTXN0WlNxTjdQYXhR0gHzAUFVX3lxTE5OQUNqVFY3WFcxaTlDYURlUEdaTW1Kc3pjZU5CdHBvUTg1WG1jN1V1S2pTNGZvSlZHaDhyTGoyeldGTFlQZ2pMRGxvWVBteXd4by15WUJmdjcxTWRrX0FPRDV1M2lnUW9sc1ltQW45Y3AtWlVqRjVtd2pYZjFYSVh0YXBpTzRONk5zb2VORy1QVGpQbVF5Mm0yblh4TWxMdV8yS2ZwT05RSUdvbDFicV9ENV9sLXJqNlo5V2lOTkowdUtZMFItM05kVGxyNXBIWllNTGthTUZKR09LZlUyWlE2N3BuNkpTLVRrdkFxS2pLQ3k3TQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-31T06:48:45+00:00",
-      "summary": "Newsmakers, 2026: Anthropic leapfrogged OpenAI, then faced the public markets  The Economic Times",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Oracle lines up $15.7B from Broadcom to buy OpenAI's custom chips - Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb25BYUZNb05CaUtmd18tdld6UGY2TFRFZkRzY1lBSVV4a2ZucHlic2ZSalhwc3RVS0w5VkdmWWF1TmlDOHdvQ2RYN3diYTN0YkJtQUVpU3llS3VEbFI5X3NZT0lucEdIU1FGNlBSVWpKczYwV3ZvX0QyQVpTSTJHN3lFTk91NDNlTGREczlVUm9XRk5RdmZmTnFGVWRpVGs?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-31T05:27:55+00:00",
-      "summary": "Oracle lines up $15.7B from Broadcom to buy OpenAI's custom chips  Dealroom",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Oracle reportedly arranges up to $15.7 billion to finance OpenAI chip purchases - Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZFAyT0RSUUpoMDkyTTZDWlhlTmVLZ3BEQ3JKN0lNblhmcFhxZzdqSEEwS2tKSnBPaTNUZ0NyRDlBWHNiMUlyZXRYcTV5M2NzaGRWcmtRNE5TX2Y1N0xCMnM2UzUtQl8xVDBxdlNCblFDaDBacXZKbXRqUnFPQlQxMU91V2V0TzVVUUo2b1Y3VTg5bFJuZC1TNnVZUzdnOWd4TWRfcGpNbw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-31T04:29:15+00:00",
-      "summary": "Oracle reportedly arranges up to $15.7 billion to finance OpenAI chip purchases  Goa Chronicle",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI won't rule out building its own chip fab - digitimes",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbWkza2lhLXRJQ3NiZkJjbzFwTmZsa1A5VGhKVWtVUWNxNUdhSEVXR0p3eW1fVFZLUU5DVkNzc1Vld1MzWFgyNFh3MEJib2NWckwzZE01YzdtOUhLeWhkc1JUbXpSdGNobzFZczkyQ2kwNWZJM2JVYnJ0TnRqaWlCa1pZdFZOUVZMRUE?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-31T03:29:16+00:00",
-      "summary": "OpenAI won't rule out building its own chip fab  digitimes",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Doesn’t Rule Out Building Its Own Wafer Fabrication Plant: Key Insights Into AI Chip Manufacturing Ambitions - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51S2lrMF9WNDNIXzhzeldDNW1XeDVJOURkX1BYbF9ib2JmV2J3b2Y0QWY0cllwR1pHLVF1WjFVNXFyYmp6end4d1Q5YkVfVkZlc3Bj?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-31T02:00:38+00:00",
-      "summary": "OpenAI Doesn’t Rule Out Building Its Own Wafer Fabrication Plant: Key Insights Into AI Chip Manufacturing Ambitions  36Kr",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI’s Jalapeño Chip Is Getting Real - The Information",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3IwelE4R3lJamVZRkxCcWp1UkNJZHB0YzgwWG5OZXpCSTlNcm9CZnp0dGhjUWVlazlpS0hYZDRlYzQ2RmNBQjJwTnZBRktUMHJwTE5qV08yLU9ta01DUEZFVE16TUFEeWxqTXptdjQwU2Q5b21NSlZVS0xBRDlMUmlNWXpmLWtRdFRNYkVXTDE3aU16?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-31T01:00:00+00:00",
-      "summary": "OpenAI’s Jalapeño Chip Is Getting Real  The Information",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI details $7.6M in Effingham grants - Statesboro Herald",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3J2Z0RsTENubDQ2aXZKSkdxVHhRcDR3MDN6Njl2NEg4TlZFLTZ5UlBLSDd1X25fSUswS0xJLUw1TVhaUlc3cU9rVUpXNzNsT1FucVpYcER1UUVmYTNEZExwSUN1NTY0LUdXcVF3NHk3SXgwOVdQMnFqSmw0TFpSaV91X3E?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-31T00:06:16+00:00",
-      "summary": "OpenAI details $7.6M in Effingham grants  Statesboro Herald",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Build Your Custom iPhone App in 5 Minutes | OpenAI Lets You Ditch the App Store - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtblg2RDdvM1ZWY0JCbmZkT3pmOWlIQjFhc3owckVIRk1pREhRMDVXTjV2MVlmLUVIOVNxejk4aG1pNF9CbXU5TUVacjR3VUpWcHpr?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-31T00:00:32+00:00",
-      "summary": "Build Your Custom iPhone App in 5 Minutes | OpenAI Lets You Ditch the App Store  36Kr",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI now lets you build and preview iPhone apps from an iPhone - The Apple Post",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONWp6dGJoWE05NHgtakFJMGYta2d0VHRLcEF1RnJKQmdCYmEzTDhERXl3Wmo3OWUtLW1FbW5sMmxCV09wM1lEWmlDQVdwTUtMWlZQSkpUaEQ5MGRMT2IwQk9zNmR6c3dILS1fV3NCOXc2WlhHZC1WSjN5SFZpblQxR1Vjd083WjVTZlZvemxvS1ZiRWVOS3BJNDNCOVpwa1JRYVlYQ3pWVHVNQnMwcGxxRtIBtgFBVV95cUxQYWZHLTJzMWV3X056d2V3MlBGZzd2azRUQlU3WnhlalRwcFVXb2ZpTzU5dS02c29WUEhqeG04dmE3YzdNQ3JQOW51eGl1V2ZUMUwtTkFyZm5EQUUtYVI1RVdtMjNucUtuWEt6akxOeUhZbnptekhXQkxmV19yRERKdVdodnExcm0xeUFBNnZzX2pHUlBObHkwQzlRd1Y1MUxqLWxPYzJzWlY3NVhER1NqNzV1UVRSUQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T23:56:25+00:00",
-      "summary": "OpenAI now lets you build and preview iPhone apps from an iPhone  The Apple Post",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLThRZ0NoZndwdXdtNWJESmMzTlg2cnJDa2d2SnhGNmI2RVZ3ald1YnRldzdNdkxLa3lvODNwQ005NnMwZldpRlJaZ0wzUklzLTlaV0dycldLUUQ2ZTY0TTAtbWc5Q1ZlQnFZTU15SGZEV0RsTm1HZXV1M1BMTkNvdF82bmNYVU9hYWFhZ1JUcG9GdXpFbG8tR1F5VGE0akpFbDQ2bw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T23:09:28+00:00",
-      "summary": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers  Yahoo Finance",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkFCTHFuNks0OVY4XzU1YWJOOF92SklhN0gxY180UUV0ZFVXa1U2Nk1CTHBTUFgtckQ2Ti1uUFFaR3NEaDcxczBsWXhuRUQwcWVwaWxzaVlaaUZha2V4d2VFc0t4OEtIUFhOeXV6d00wbTlrbzBNUW9qZlpnQXhvSkxueXFpSS1wN2JpUGs0VWdZdw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T22:07:39+00:00",
-      "summary": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips  Yahoo Finance",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI's chip bet could change its IPO story - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW9PeWpuWmtCcjhZU2dVWnlJVzI4NGtOam9GXzhfd1pnRHlfQ0VTTFd6bS1TNlg5alRiaWJTNWlhX184N1Bmd1VTdmJhOWI3TkFVRTlHVGVYMHJwZl85NFhsZ1VYREpTNmtVN3UyOVVMWWZXWllEdF9SU1l3THdWaEhZTEl0OHlyQ0RlX0t3M3Rja0RS?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T22:03:55+00:00",
-      "summary": "OpenAI's chip bet could change its IPO story  Yahoo Finance",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "CoreWeave shares fall on OpenAI miss and debt concerns - StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmVLQTNDY2tPeDlvakFkVkVZVURGQVlzdUZUUU9rS2xnRzZDVTd2d081YjdzcUM3S3hDRks0X3RYMnNDOGRiSklUc0QxTDdMdlJVWk9MNC16UDhKSkxLMnpyQ193SGc0RjJGNmFTNXpGQWpQbzRRYzA0V1lOYWlkYmtfRXRpQXNSdzlqQmtqTDRlOWdkUVA5Szl1Zm54ZHliMmpXMkMtcnVWYmpH?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T21:34:35+00:00",
-      "summary": "CoreWeave shares fall on OpenAI miss and debt concerns  StreetInsider",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHBpWWZVTEI2amtPMW9UZGhrZGtCU2h1RGptSDU3U2NlaFJ1TUllNnNUUEZhUENyRk10N2RPRUN1dFlwbUNBcUMxWDBVQjJITTJWZ0dwRG80ek9oOGxoQ0J4djZiWlZXQjFIXzBJVlhsajRrZlhhcXhXbzg4UF8xT3RtMVc3eHlpd0JXYXQ5VWlrSjJfSnQtQTk4aHdGalNOLTZSU1V5VVN3V2NzS1Fj?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T21:08:00+00:00",
-      "summary": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips  SiliconANGLE",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Why OpenAI’s IPO Tax Boost Could Come Later - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkZscTdPd1hnaEtKb2hXWThrQ1BrWlNHVWd1Umg1UWxWelI2TWlHTjlKRm0yYzhKUnR3MFJ3NTdEVEw0TUJlVllHdWNGaklnTnQ5a2ltMmNZTFVEOU1UTnZoWVA1MEc2Uzc0MV9oU3hMdmM0UW51M3RRT3NpcE56OGR3Yw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T20:43:42+00:00",
-      "summary": "Why OpenAI’s IPO Tax Boost Could Come Later  The Defiant",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "OpenAI's 2026 didn't go the way Instagram's boss expected - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOW45Y0dMS25yYkQ1TFBiZFZwTlFTeVFSbDRXS194djM1LWgwUzZCT2hia3dZVy1CUUtvSlU2M2FJNThsOUt0ZENCeFRBZjd0UHN4cFZaaFdWeTJlVkM1d2RUOFlnczJrOXI5a1RRUkdtZUxEOXdRWWtJYWd3bkYtTkJmVy1yQ3NtNnl5aWNBV1NlQjV6MzljRjFDU3pRQQ?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T19:17:00+00:00",
-      "summary": "OpenAI's 2026 didn't go the way Instagram's boss expected  Yahoo Finance",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWFWR2dzUWxfYnlqcEFwM3JEODlhSDg1bnBxNW9XYU04RVZaT21oajJTQlhxM0dERjl6Sm5jOFRtWGdENExBU0RvaTFWUFFTaEkxQmtfVXdZVkhlSTFTZGZOWkhtWmk1eDQydGJRNUV1eXA2QTU5cGVpZl9TYjhZTW85SXFaOFFscnhZdVY0Z2lzTjQ0MmNjSA?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T18:15:51+00:00",
-      "summary": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival  Yahoo Finance",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Oracle borrowing up to $16B to buy OpenAI’s Jalapeño chips: report - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcG5uWkFhNnZfZ0sxdmQ0MU1nUzFsTjlzVXBfYlAzelVRVzdXWUcwWE9nVjhxbW9GOGVRVGNyRjltRnA5SjBhMEZwbzVEZzVpR181ZnpEWEtxNjktbm5jM18tOUlmdjVoQVRncW1vYVZMbFRLT1I0Q1g3ZnlzVFVYWFViUXV3SUhlZ3JGVWgyX2RmZUszOXI0RFIxS19faHYxS2ZLaHpFb2I3aVlJcWJWYVZqQXJ2TVNycHJHUDJZeE85WDZGR0hfaW9JS2VENW1ZOWlQTUVlMXBocms?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T18:07:00+00:00",
-      "summary": "Oracle borrowing up to $16B to buy OpenAI’s Jalapeño chips: report  New York Post",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Why a woman fighting a tax break for Oracle, OpenAI data center sued Saline Township - MLive.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcmZnbmdzcWt1b1pCRzFjOUp2Wml3WHFScWFrNGx2MG54ME5NM2NEM0dqYzZBUlhWZUU2QXhESUh1T0FHRUJQZWtqdERCckdyV1NoSTdBVGl2elBlTkVzaWRUcWRGQjA4d0NsNWlYdFprelNYV0lkcVNhc1FhdlZRcHktYmFHXzV0RTNNX0JNcl8wWmdMWEtLYmVNaVNGMGhZdU5fRC1QVG5rNjRETk8yRUtqazFvZ0ZHWU1KaDZYc2h2Y2gwRFdZNjFod1psZw?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T17:57:00+00:00",
-      "summary": "Why a woman fighting a tax break for Oracle, OpenAI data center sued Saline Township  MLive.com",
-      "topic": "openai",
-      "topicLabel": "OpenAI"
-    },
-    {
-      "title": "Hedge fund Citadel pays its data scientists more than OpenAI - eFinancialCareers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWS1OaFdRWV9PUU9felJaaV9yZWM2VVNNdHlzWWJVQUQ0NTVwRm8ySXFySlBnczJmMWd3UHZDZzhfRUNCbjFGZ0VKc3V4WUVDUUhzUGRiUlB6eEswSGNJRXdIU1Y2bjdtVVc2Z093WE9RQXRIdXpzWk5WcjdOZXRMc29uTmNIcF9pS3NSbDFoNmFkNVdXWG1OVUQyNU92YUFseHc?oc=5",
-      "source": "news.google.com",
-      "publishedAt": "2026-12-30T17:48:36+00:00",
-      "summary": "Hedge fund Citadel pays its data scientists more than OpenAI  eFinancialCareers",
+      "publishedAt": "2026-12-31T07:01:45+00:00",
+      "summary": "Intel courts a CPU start-up as Broadcom finances Oracle's OpenAI chip purchases  Dealroom",
       "topic": "openai",
       "topicLabel": "OpenAI"
     }
